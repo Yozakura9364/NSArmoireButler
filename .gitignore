@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.zip
+*.sha256.txt
+publish/
+artifacts/
+dist/
