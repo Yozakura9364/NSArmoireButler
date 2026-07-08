@@ -1,12 +1,13 @@
 # NSArmoire Butler
 
-NSArmoire Butler reads the local FFXIV game process and exposes a loopback-only JSON API for the NSArmoire web page.
+NSArmoire Butler reads the local FFXIV game process, shows a small pixel-style Windows guide window, and exposes a loopback-only JSON API for the NSArmoire web page.
 
 The helper only listens on `127.0.0.1`. It does not upload wardrobe snapshots to a server.
 
 Current MVP scope:
 
 - Reads `ffxiv_dx11.exe`.
+- Shows current process, character, core storage progress, retainer cache progress, and the next in-game window the user should open.
 - Reads current character name and home world for snapshot identity.
 - Locates glamour dresser, inventory, armoury, saddlebag, current retainer cache, retainer identities, and cabinet data using external process memory probes.
 - Exposes `nsarmoire.snapshot.v1`.
@@ -19,6 +20,8 @@ Current MVP scope:
 ```powershell
 dotnet run --project .\NSArmoireButler.csproj
 ```
+
+The executable opens a Windows GUI window. Closing the window stops the local API server.
 
 Optional arguments:
 

@@ -22,6 +22,8 @@ internal sealed class LocalHttpServer
     private readonly Uri webUrl;
     private readonly bool openWebOnStart;
 
+    public event Action? ShutdownRequested;
+
     public LocalHttpServer(
         SnapshotService snapshotService,
         int port,
@@ -159,7 +161,24 @@ internal sealed class LocalHttpServer
 
             if (shouldStop)
             {
-                _ = Task.Run(Stop);
+                _ = Task.Run(() =>
+                {
+                    try
+                    {
+                        ShutdownRequested?.Invoke();
+                    }
+                    finally
+                    {
+                        try
+                        {
+                            Stop();
+                        }
+                        finally
+                        {
+                            Environment.Exit(0);
+                        }
+                    }
+                });
             }
         }
     }
