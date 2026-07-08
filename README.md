@@ -10,6 +10,7 @@ Current MVP scope:
 - Reads current character name and home world for snapshot identity.
 - Locates glamour dresser, inventory, armoury, saddlebag, current retainer cache, retainer identities, and cabinet data using external process memory probes.
 - Exposes `nsarmoire.snapshot.v1`.
+- Emits `/probe.snapshotContentHash` so the web page can refresh only when readable wardrobe content changes.
 - Emits per-instance `hq`, dye, quantity, and `spiritbond` fields for inventory-like containers when they are readable.
 - Emits `character.name` and `character.world` when the character is loaded. Stable character ID is reserved for a later step.
 
@@ -94,12 +95,11 @@ The helper uses this catalog to map cabinet entries and filter known appearance 
 ## Release build
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\package-release.ps1 -Version 0.5.0
+powershell -ExecutionPolicy Bypass -File .\scripts\package-release.ps1 -Version 0.5.1
 ```
 
 The script writes:
 
 ```text
-dist/NSArmoireButler-v0.5.0-win-x64.zip
-dist/NSArmoireButler-v0.5.0-win-x64.zip.sha256.txt
+dist/NSArmoireButler-v0.5.1-win-x64.zip
 ```
