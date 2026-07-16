@@ -126,10 +126,17 @@ internal sealed class ArmoireCatalogLookup
     {
         foreach (var root in EnumerateSearchRoots())
         {
-            var candidate = Path.Combine(root, "public", "data", "armoire-catalog.json");
-            if (File.Exists(candidate))
+            foreach (var relativePath in new[]
             {
-                return candidate;
+                Path.Combine("web", "data", "armoire-catalog.json"),
+                Path.Combine("public", "data", "armoire-catalog.json")
+            })
+            {
+                var candidate = Path.Combine(root, relativePath);
+                if (File.Exists(candidate))
+                {
+                    return candidate;
+                }
             }
         }
 

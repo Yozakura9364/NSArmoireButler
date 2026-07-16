@@ -2,11 +2,12 @@
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
         Title="衣柜管家"
-        Width="390"
-        MinWidth="360"
-        Height="540"
-        MinHeight="460"
+        Width="1360"
+        MinWidth="960"
+        Height="860"
+        MinHeight="640"
         WindowStartupLocation="CenterScreen"
         WindowStyle="None"
         ResizeMode="CanResize"
@@ -16,43 +17,17 @@
         UseLayoutRounding="True">
     <shell:WindowChrome.WindowChrome>
         <shell:WindowChrome CaptionHeight="0"
-                            CornerRadius="0"
-                            GlassFrameThickness="0"
-                            ResizeBorderThickness="6" />
+                                  CornerRadius="0"
+                                  GlassFrameThickness="0"
+                                  ResizeBorderThickness="6" />
     </shell:WindowChrome.WindowChrome>
-    <Window.Resources>
-        <DataTemplate x:Key="ReadinessItemTemplate">
-            <Grid Margin="0,2" MinHeight="24">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="16" />
-                    <ColumnDefinition Width="*" />
-                    <ColumnDefinition Width="Auto" />
-                </Grid.ColumnDefinitions>
-                <Border Width="10"
-                        Height="10"
-                        Background="{Binding MarkerBrush}"
-                        BorderBrush="{StaticResource InkBrush}"
-                        BorderThickness="2"
-                        VerticalAlignment="Center" />
-                <TextBlock Grid.Column="1"
-                           Text="{Binding Name}"
-                           FontWeight="Bold"
-                           VerticalAlignment="Center" />
-                <TextBlock Grid.Column="2"
-                           Text="{Binding StatusText}"
-                           Foreground="{Binding TextBrush}"
-                           FontWeight="Bold"
-                           VerticalAlignment="Center" />
-            </Grid>
-        </DataTemplate>
-    </Window.Resources>
 
     <Border BorderBrush="{StaticResource InkBrush}"
             BorderThickness="3"
             Background="{StaticResource PanelBrush}">
         <Grid>
             <Grid.RowDefinitions>
-                <RowDefinition Height="48" />
+                <RowDefinition Height="46" />
                 <RowDefinition Height="*" />
             </Grid.RowDefinitions>
 
@@ -86,6 +61,14 @@
                                   Stretch="Fill"
                                   Fill="{StaticResource InkBrush}"
                                   Data="M0,0 H12 V3 H0 Z" />
+                        </Button>
+                        <Button Style="{StaticResource WindowChromeButton}"
+                                Margin="6,0,0,0"
+                                Click="MaximizeButton_OnClick">
+                            <Rectangle Width="12"
+                                       Height="10"
+                                       Stroke="{StaticResource InkBrush}"
+                                       StrokeThickness="2" />
                         </Button>
                         <Button x:Name="PinButton"
                                 Style="{StaticResource WindowChromeButton}"
@@ -121,124 +104,35 @@
                 </Grid>
             </Border>
 
-            <Grid Grid.Row="1" Margin="10">
-        <ScrollViewer Style="{StaticResource PixelScrollViewer}"
-                      VerticalScrollBarVisibility="Auto">
-            <StackPanel>
-                <Border Style="{StaticResource PixelPanel}">
-                    <Grid>
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                        </Grid.RowDefinitions>
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*" />
-                            <ColumnDefinition Width="Auto" />
-                        </Grid.ColumnDefinitions>
+            <Grid Grid.Row="1" Background="White">
+                <wv2:WebView2 x:Name="WorkbenchWebView"
+                              NavigationCompleted="WorkbenchWebView_OnNavigationCompleted" />
 
-                        <StackPanel>
-                            <TextBlock Text="{Binding CharacterLabel}"
-                                       FontSize="16"
-                                       FontWeight="Black" />
-                            <TextBlock Text="{Binding EndpointLabel}"
-                                       Margin="0,4,0,0"
-                                       Foreground="{StaticResource MutedBrush}"
-                                       FontWeight="Bold" />
-                        </StackPanel>
+                <Border x:Name="LoadingOverlay"
+                        Background="{StaticResource SoftBrush}">
+                    <ProgressBar Width="240"
+                                 Height="8"
+                                 IsIndeterminate="True"
+                                 VerticalAlignment="Center" />
+                </Border>
 
-                        <Button Grid.Column="1"
-                                Content="打开网页"
+                <Border x:Name="ErrorOverlay"
+                        Background="{StaticResource SoftBrush}"
+                        Visibility="Collapsed">
+                    <StackPanel HorizontalAlignment="Center"
+                                VerticalAlignment="Center">
+                        <TextBlock x:Name="ErrorMessageText"
+                                   Text="本地工作台加载失败"
+                                   FontSize="18"
+                                   FontWeight="Black"
+                                   HorizontalAlignment="Center" />
+                        <Button Content="重试"
                                 Style="{StaticResource PrimaryPixelButton}"
-                                Command="{Binding OpenWebCommand}" />
-
-                        <TextBlock Grid.Row="1"
-                                   Grid.ColumnSpan="2"
-                                   Text="{Binding NextStep}"
-                                   Margin="0,10,0,0"
-                                   FontWeight="Bold"
-                                   Foreground="{Binding NextStepBrush}" />
-                    </Grid>
-                </Border>
-
-                <Border Style="{StaticResource PixelPanel}" Margin="0,8,0,0">
-                    <StackPanel>
-                        <TextBlock Text="游戏进程"
-                                   FontSize="14"
-                                   FontWeight="Black" />
-                        <Grid Margin="0,8,0,0">
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="*" />
-                                <ColumnDefinition Width="Auto" />
-                            </Grid.ColumnDefinitions>
-                            <ComboBox ItemsSource="{Binding Processes}"
-                                      SelectedItem="{Binding SelectedProcess}">
-                                <ComboBox.ItemTemplate>
-                                    <DataTemplate>
-                                        <TextBlock Text="{Binding DisplayName}"
-                                                   FontWeight="Bold"
-                                                   VerticalAlignment="Center" />
-                                    </DataTemplate>
-                                </ComboBox.ItemTemplate>
-                            </ComboBox>
-                            <Button Grid.Column="1"
-                                    Content="选择"
-                                    Margin="8,0,0,0"
-                                    Style="{StaticResource PixelButton}"
-                                    Command="{Binding SelectProcessCommand}" />
-                        </Grid>
+                                Margin="0,16,0,0"
+                                HorizontalAlignment="Center"
+                                Click="RetryButton_OnClick" />
                     </StackPanel>
                 </Border>
-
-                <Border Style="{StaticResource PixelPanel}" Margin="0,8,0,0">
-                    <StackPanel>
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="*" />
-                                <ColumnDefinition Width="Auto" />
-                            </Grid.ColumnDefinitions>
-                            <TextBlock Text="读取进度"
-                                       FontSize="14"
-                                       FontWeight="Black" />
-                            <TextBlock Grid.Column="1"
-                                       Text="{Binding ProgressSummary}"
-                                       Foreground="{StaticResource MutedBrush}"
-                                       FontWeight="Bold" />
-                        </Grid>
-
-                        <TextBlock Text="基础收纳"
-                                   Margin="0,10,0,3"
-                                   Foreground="{StaticResource MutedBrush}"
-                                   FontWeight="Bold" />
-                        <ItemsControl ItemsSource="{Binding CoreStorageItems}"
-                                      ItemTemplate="{StaticResource ReadinessItemTemplate}" />
-
-                        <TextBlock Text="{Binding RetainerHeader}"
-                                   Margin="0,10,0,3"
-                                   Foreground="{StaticResource MutedBrush}"
-                                   FontWeight="Bold" />
-                        <ItemsControl ItemsSource="{Binding RetainerItems}"
-                                      ItemTemplate="{StaticResource ReadinessItemTemplate}" />
-                    </StackPanel>
-                </Border>
-
-                <Border Style="{StaticResource PixelPanel}" Margin="0,8,0,0">
-                    <WrapPanel>
-                        <Button Content="刷新"
-                                Style="{StaticResource PixelButton}"
-                                Command="{Binding RefreshCommand}"
-                                Margin="0,0,8,8" />
-                        <Button Content="清空雇员缓存"
-                                Style="{StaticResource PixelButton}"
-                                Command="{Binding ClearRetainerCacheCommand}"
-                                Margin="0,0,8,8" />
-                        <Button Content="刷新进程"
-                                Style="{StaticResource PixelButton}"
-                                Command="{Binding RefreshProcessesCommand}"
-                                Margin="0,0,8,8" />
-                    </WrapPanel>
-                </Border>
-            </StackPanel>
-        </ScrollViewer>
             </Grid>
         </Grid>
     </Border>

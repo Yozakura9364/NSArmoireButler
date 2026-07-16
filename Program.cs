@@ -24,15 +24,10 @@ internal static class Program
             snapshotService,
             options.Port,
             options.AllowedOrigins,
-            options.WebUrl,
-            options.OpenWebOnStart);
+            options.WebRoot);
 
-        var viewModel = new ButlerViewModel(snapshotService, options);
         var app = new App(snapshotService, server);
-        var window = new MainWindow
-        {
-            DataContext = viewModel
-        };
+        var window = new MainWindow(options.WorkbenchUrl);
         server.ShutdownRequested += () =>
         {
             app.Dispatcher.BeginInvoke(() =>
@@ -53,21 +48,16 @@ internal static class Program
             {
                 server.Run();
             }
-            catch (HttpListenerException error)
+            catch (HttpListenerException)
             {
-                viewModel.ReportServerError(error.ErrorCode switch
-                {
-                    32 or 183 => $"端口 {options.Port} 已被占用，请关闭旧的衣柜管家或使用 --port 指定其他端口。",
-                    _ => "本地接口启动失败。"
-                });
+                window.ReportServerError();
             }
             catch
             {
-                viewModel.ReportServerError("本地接口启动失败。");
+                window.ReportServerError();
             }
         });
 
-        viewModel.Start();
         app.Run(window);
     }
 }

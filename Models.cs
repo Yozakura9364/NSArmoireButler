@@ -3,7 +3,7 @@ namespace NightingaleSilence.NSArmoire.Helper;
 internal static class ArmoireContracts
 {
     public const string SnapshotSchemaVersion = "nsarmoire.snapshot.v1";
-    public const string HelperVersion = "0.5.1";
+    public const string HelperVersion = "0.5.2";
 }
 
 internal sealed record ArmoireOwnedItem(
@@ -18,6 +18,7 @@ internal sealed record ArmoireOwnedItem(
     uint? InventoryType = null,
     string? RetainerId = null,
     string? RetainerName = null,
+    int? RetainerSlot = null,
     uint? CabinetId = null);
 
 internal sealed record ArmoireCharacter(
@@ -124,6 +125,7 @@ internal sealed record RetainerProbeResult(
 internal sealed record RetainerCacheProbeResult(
     string RetainerId,
     string RetainerName,
+    int Slot,
     int ItemCount,
     string UpdatedAt);
 
@@ -143,8 +145,6 @@ internal sealed record GameProcessInfo(
     string StatusMessage);
 
 internal sealed record ProcessSelectRequest(int Pid);
-
-internal sealed record OpenV2Result(string Url);
 
 internal sealed record HelperShutdownResult(bool Ok);
 

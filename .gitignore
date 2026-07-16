@@ -10,3 +10,4 @@ artifacts/
 dist/
 icon.png
 pin-small.svg
+public/web/

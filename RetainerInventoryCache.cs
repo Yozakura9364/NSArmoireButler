@@ -10,7 +10,8 @@ internal sealed class RetainerInventoryCache
     private readonly Dictionary<ulong, RetainerInventoryCacheEntry> entries = new();
 
     public IReadOnlyList<RetainerInventoryCacheEntry> Entries => entries.Values
-        .OrderBy(entry => entry.RetainerName, StringComparer.OrdinalIgnoreCase)
+        .OrderBy(entry => entry.Slot)
+        .ThenBy(entry => entry.RetainerName, StringComparer.OrdinalIgnoreCase)
         .ThenBy(entry => entry.RetainerId)
         .ToArray();
 
@@ -81,6 +82,7 @@ internal sealed class RetainerInventoryCache
         entries[retainer.RetainerId] = new RetainerInventoryCacheEntry(
             RetainerId: retainer.RetainerId,
             RetainerName: retainer.Name,
+            Slot: retainer.Slot,
             UpdatedAt: DateTimeOffset.UtcNow,
             Items: items
                 .OrderBy(item => item.InventoryType)
@@ -112,5 +114,6 @@ internal sealed class RetainerInventoryCache
 internal sealed record RetainerInventoryCacheEntry(
     ulong RetainerId,
     string RetainerName,
+    int Slot,
     DateTimeOffset UpdatedAt,
     IReadOnlyList<InventoryItemRecord> Items);

@@ -144,7 +144,8 @@ internal sealed class SnapshotService : IDisposable
                     .Select(item => ToOwnedItem(
                         item,
                         retainerId: entry.RetainerId.ToString(),
-                        retainerName: entry.RetainerName))));
+                        retainerName: entry.RetainerName,
+                        retainerSlot: entry.Slot))));
 
             var dresserLoaded = false;
             if (reader is not null)
@@ -419,6 +420,7 @@ internal sealed class SnapshotService : IDisposable
             .Select(entry => new RetainerCacheProbeResult(
                 RetainerId: entry.RetainerId.ToString(),
                 RetainerName: entry.RetainerName,
+                Slot: entry.Slot,
                 ItemCount: entry.Items.Count,
                 UpdatedAt: entry.UpdatedAt.ToString("O")))
             .ToArray();
@@ -621,7 +623,8 @@ internal sealed class SnapshotService : IDisposable
     private static ArmoireOwnedItem ToOwnedItem(
         InventoryItemRecord item,
         string? retainerId = null,
-        string? retainerName = null)
+        string? retainerName = null,
+        int? retainerSlot = null)
     {
         return new ArmoireOwnedItem(
             ItemId: item.ItemId,
@@ -634,7 +637,8 @@ internal sealed class SnapshotService : IDisposable
             SlotIndex: item.SlotIndex,
             InventoryType: item.InventoryType,
             RetainerId: retainerId,
-            RetainerName: retainerName);
+            RetainerName: retainerName,
+            RetainerSlot: retainerSlot);
     }
 
     private bool IsKnownAppearanceItem(uint itemId)

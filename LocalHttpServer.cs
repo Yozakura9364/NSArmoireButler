@@ -1,7 +1,6 @@
 using System.Net;
 using System.Text;
 using System.Text.Json;
-using System.Diagnostics;
 using System.Text.Json.Serialization;
 
 namespace NightingaleSilence.NSArmoire.Helper;
@@ -19,8 +18,7 @@ internal sealed class LocalHttpServer
     private readonly SnapshotService snapshotService;
     private readonly int port;
     private readonly IReadOnlySet<string> additionalAllowedOrigins;
-    private readonly Uri webUrl;
-    private readonly bool openWebOnStart;
+    private readonly string webRoot;
 
     public event Action? ShutdownRequested;
 
@@ -28,14 +26,12 @@ internal sealed class LocalHttpServer
         SnapshotService snapshotService,
         int port,
         IReadOnlySet<string> additionalAllowedOrigins,
-        Uri webUrl,
-        bool openWebOnStart)
+        string webRoot)
     {
         this.snapshotService = snapshotService;
         this.port = port;
         this.additionalAllowedOrigins = additionalAllowedOrigins;
-        this.webUrl = webUrl;
-        this.openWebOnStart = openWebOnStart;
+        this.webRoot = Path.GetFullPath(webRoot);
     }
 
     public void Run()
@@ -44,14 +40,9 @@ internal sealed class LocalHttpServer
         listener.Prefixes.Add(prefix);
         listener.Start();
 
-        Console.WriteLine($"NSArmoire helper listening on {prefix}");
-        Console.WriteLine($"NSArmoire page: {webUrl}");
+        Console.WriteLine($"NSArmoire Butler listening on {prefix}");
+        Console.WriteLine($"NSArmoire workbench root: {webRoot}");
         Console.WriteLine("Press Ctrl+C to stop.");
-
-        if (openWebOnStart)
-        {
-            TryOpenWebPageOnStart();
-        }
 
         while (listener.IsListening)
         {
@@ -92,16 +83,7 @@ internal sealed class LocalHttpServer
             var path = context.Request.Url?.AbsolutePath ?? "/";
             switch (path)
             {
-                case "/":
-                    await WriteText(
-                        context,
-                        $"NSArmoire local helper\nV2 page: {webUrl}\nOpen with: /open-v2");
-                    break;
-                case "/open-v2" when context.Request.HttpMethod == "GET":
-                    OpenWebPage();
-                    await WriteJson(context, new OpenV2Result(webUrl.ToString()));
-                    break;
-                case "/health":
+                case "/health" when context.Request.HttpMethod == "GET":
                     await WriteJson(context, snapshotService.GetHealth());
                     break;
                 case "/processes" when context.Request.HttpMethod == "GET":
@@ -134,10 +116,13 @@ internal sealed class LocalHttpServer
                     shouldStop = true;
                     break;
                 default:
-                    await WriteJson(
-                        context,
-                        new HelperError("not_found", "接口不存在"),
-                        statusCode: 404);
+                    if (!await TryWriteStaticFile(context, path))
+                    {
+                        await WriteJson(
+                            context,
+                            new HelperError("not_found", "资源不存在"),
+                            statusCode: 404);
+                    }
                     break;
             }
         }
@@ -183,32 +168,72 @@ internal sealed class LocalHttpServer
         }
     }
 
-    private void OpenWebPage()
+    private async Task<bool> TryWriteStaticFile(HttpListenerContext context, string requestPath)
     {
-        try
+        if (context.Request.HttpMethod is not ("GET" or "HEAD"))
         {
-            Process.Start(new ProcessStartInfo
-            {
-                FileName = webUrl.ToString(),
-                UseShellExecute = true
-            });
+            return false;
         }
-        catch
-        {
-            throw new HelperRequestException("open_v2_failed", "打开 V2 页面失败", 500);
-        }
-    }
 
-    private void TryOpenWebPageOnStart()
-    {
+        string relativePath;
         try
         {
-            OpenWebPage();
+            relativePath = Uri.UnescapeDataString(requestPath)
+                .TrimStart('/')
+                .Replace('/', Path.DirectorySeparatorChar);
         }
-        catch
+        catch (UriFormatException)
         {
-            Console.Error.WriteLine("启动时打开网页失败，可手动访问上方 NSArmoire page 地址。");
+            return false;
         }
+
+        if (string.IsNullOrWhiteSpace(relativePath))
+        {
+            relativePath = "index.html";
+        }
+
+        var candidatePath = Path.GetFullPath(Path.Combine(webRoot, relativePath));
+        var webRootPrefix = webRoot.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar)
+            + Path.DirectorySeparatorChar;
+
+        if (!candidatePath.StartsWith(webRootPrefix, StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        if (Directory.Exists(candidatePath))
+        {
+            candidatePath = Path.Combine(candidatePath, "index.html");
+        }
+
+        if (!File.Exists(candidatePath) && string.IsNullOrEmpty(Path.GetExtension(relativePath)))
+        {
+            candidatePath = Path.Combine(webRoot, "index.html");
+        }
+
+        if (!File.Exists(candidatePath))
+        {
+            return false;
+        }
+
+        var file = new FileInfo(candidatePath);
+        context.Response.StatusCode = 200;
+        context.Response.ContentType = GetContentType(file.Extension);
+        context.Response.ContentLength64 = file.Length;
+        context.Response.Headers["X-Content-Type-Options"] = "nosniff";
+        context.Response.Headers["Cache-Control"] =
+            requestPath.StartsWith("/assets/", StringComparison.OrdinalIgnoreCase)
+                ? "public, max-age=31536000, immutable"
+                : "no-cache";
+
+        if (context.Request.HttpMethod == "HEAD")
+        {
+            return true;
+        }
+
+        await using var stream = File.OpenRead(candidatePath);
+        await stream.CopyToAsync(context.Response.OutputStream);
+        return true;
     }
 
     private void AddCorsHeaders(HttpListenerContext context)
@@ -267,13 +292,26 @@ internal sealed class LocalHttpServer
             && uri.Host is "localhost" or "127.0.0.1" or "::1";
     }
 
-    private static async Task WriteText(HttpListenerContext context, string text, int statusCode = 200)
+    private static string GetContentType(string extension)
     {
-        var bytes = Encoding.UTF8.GetBytes(text);
-        context.Response.StatusCode = statusCode;
-        context.Response.ContentType = "text/plain; charset=utf-8";
-        context.Response.ContentLength64 = bytes.Length;
-        await context.Response.OutputStream.WriteAsync(bytes);
+        return extension.ToLowerInvariant() switch
+        {
+            ".css" => "text/css; charset=utf-8",
+            ".html" => "text/html; charset=utf-8",
+            ".ico" => "image/x-icon",
+            ".jpg" or ".jpeg" => "image/jpeg",
+            ".js" or ".mjs" => "text/javascript; charset=utf-8",
+            ".json" or ".map" => "application/json; charset=utf-8",
+            ".otf" => "font/otf",
+            ".png" => "image/png",
+            ".svg" => "image/svg+xml",
+            ".ttf" => "font/ttf",
+            ".txt" => "text/plain; charset=utf-8",
+            ".webp" => "image/webp",
+            ".woff" => "font/woff",
+            ".woff2" => "font/woff2",
+            _ => "application/octet-stream"
+        };
     }
 
     private static async Task WriteJson(HttpListenerContext context, object payload, int statusCode = 200)

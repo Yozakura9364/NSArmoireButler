@@ -7,9 +7,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-    <Version>0.5.1</Version>
-    <AssemblyVersion>0.5.1.0</AssemblyVersion>
-    <FileVersion>0.5.1.0</FileVersion>
+    <Version>0.5.2</Version>
+    <AssemblyVersion>0.5.2.0</AssemblyVersion>
+    <FileVersion>0.5.2.0</FileVersion>
     <AssemblyName>NSArmoireButler</AssemblyName>
     <RootNamespace>NightingaleSilence.NSArmoire.Helper</RootNamespace>
     <ApplicationIcon>NSArmoireButler.ico</ApplicationIcon>
@@ -17,7 +17,9 @@
   <ItemGroup>
     <Resource Include="NSArmoireButler-title-24.png" />
     <Resource Include="NSArmoireButler.ico" />
-    <Content Include="public\data\**\*">
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4078.44" />
+    <Content Include="public\web\**\*">
+      <Link>web\%(RecursiveDir)%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <ExcludeFromSingleFile>true</ExcludeFromSingleFile>

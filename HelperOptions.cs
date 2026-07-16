@@ -6,18 +6,17 @@ internal sealed record HelperOptions(
     int Port,
     int? Pid,
     IReadOnlySet<string> AllowedOrigins,
-    Uri WebUrl,
-    bool OpenWebOnStart)
+    string WebRoot)
 {
-    private const string DefaultWebUrl = "https://nightingalesilence.com/#/ffxiv/armoire?connect=1";
+    public Uri WorkbenchUrl =>
+        new($"http://127.0.0.1:{Port}/#/ffxiv/armoire?connect=1");
 
     public static HelperOptions Parse(string[] args)
     {
         var port = 8015;
         int? pid = null;
         var allowedOrigins = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        var webUrl = new Uri(DefaultWebUrl);
-        var openWebOnStart = true;
+        var webRoot = Path.Combine(AppContext.BaseDirectory, "web");
 
         for (var index = 0; index < args.Length; index++)
         {
@@ -38,36 +37,13 @@ internal sealed record HelperOptions(
                     allowedOrigins.Add(next);
                     index++;
                     break;
-                case "--no-open-web":
-                    openWebOnStart = false;
-                    break;
-                case "--open-web":
-                    openWebOnStart = true;
-                    break;
-                case "--web-url" when !string.IsNullOrWhiteSpace(next):
-                    if (TryParseWebUrl(next, out var parsedWebUrl))
-                    {
-                        webUrl = parsedWebUrl;
-                    }
-
+                case "--web-root" when !string.IsNullOrWhiteSpace(next):
+                    webRoot = Path.GetFullPath(next);
                     index++;
                     break;
             }
         }
 
-        return new HelperOptions(port, pid, allowedOrigins, webUrl, openWebOnStart);
-    }
-
-    private static bool TryParseWebUrl(string? value, out Uri webUrl)
-    {
-        if (Uri.TryCreate(value, UriKind.Absolute, out var parsed)
-            && parsed.Scheme is "http" or "https")
-        {
-            webUrl = parsed;
-            return true;
-        }
-
-        webUrl = new Uri(DefaultWebUrl);
-        return false;
+        return new HelperOptions(port, pid, allowedOrigins, webRoot);
     }
 }
