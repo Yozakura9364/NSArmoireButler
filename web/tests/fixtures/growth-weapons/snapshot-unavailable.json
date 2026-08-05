@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "nsarmoire.snapshot.v1",
+  "source": "local-helper",
+  "generatedAt": "2026-07-31T00:00:00.000Z",
+  "items": [],
+  "materials": [],
+  "achievementProbe": {
+    "status": "unavailable",
+    "unlockedAchievementIds": [],
+    "capturedAt": "2026-07-31T00:00:00.000Z"
+  },
+  "materialScan": {
+    "status": "unavailable",
+    "scannedContainers": [],
+    "unavailableContainers": ["inventory", "armoury", "saddlebag", "retainer"],
+    "capturedAt": "2026-07-31T00:00:00.000Z"
+  }
+}

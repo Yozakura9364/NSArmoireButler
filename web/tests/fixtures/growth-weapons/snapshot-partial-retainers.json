@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "nsarmoire.snapshot.v1",
+  "source": "local-helper",
+  "generatedAt": "2026-07-31T00:00:00.000Z",
+  "items": [],
+  "materials": [
+    {
+      "itemId": 5001,
+      "quantity": 1,
+      "container": "inventory",
+      "containerName": "背包"
+    }
+  ],
+  "achievementProbe": {
+    "status": "ready",
+    "unlockedAchievementIds": [129],
+    "capturedAt": "2026-07-31T00:00:00.000Z"
+  },
+  "materialScan": {
+    "status": "partial",
+    "scannedContainers": ["inventory"],
+    "unavailableContainers": ["retainer"],
+    "retainerCoverage": {
+      "knownRetainerCount": 3,
+      "scannedRetainerCount": 1
+    },
+    "capturedAt": "2026-07-31T00:00:00.000Z"
+  }
+}

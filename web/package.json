@@ -1,0 +1,39 @@
+{
+  "name": "nsarmoire-butler-web",
+  "private": true,
+  "version": "0.5.2",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5176",
+    "test": "vitest run",
+    "typecheck": "vue-tsc -b",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "build:armoire-catalog": "node scripts/build-armoire-catalog.mjs",
+    "build:armoire-split-catalogs": "node scripts/build-armoire-split-catalogs.mjs",
+    "build:armoire-cabinet-catalog": "node scripts/build-armoire-cabinet-catalog.mjs",
+    "build:armoire-cabinet-source-catalog": "node scripts/build-armoire-cabinet-source-catalog.mjs",
+    "build:armoire-store-item-display-index": "node scripts/build-armoire-store-item-display-index.mjs",
+    "build:armoire-store-catalog": "node scripts/build-armoire-store-catalog.mjs",
+    "apply:armoire-store-corrections": "node scripts/apply-armoire-store-corrections.mjs",
+    "scrape:armoire-store-prices": "node scripts/scrape-armoire-store-prices.mjs",
+    "check:armoire-store-catalog": "node scripts/check-armoire-store-catalog.mjs",
+    "check:armoire-store-catalog:quiet": "node scripts/check-armoire-store-catalog.mjs --pending-limit 0",
+    "build:armoire-growth-weapon-audit": "node scripts/build-armoire-growth-weapon-audit.mjs",
+    "check:armoire-growth-weapon-audit": "node scripts/check-armoire-growth-weapon-audit.mjs",
+    "build:armoire-growth-weapon-catalog": "node scripts/build-armoire-growth-weapon-catalog.mjs",
+    "check:armoire-growth-weapon-catalog": "node scripts/check-armoire-growth-weapon-catalog.mjs",
+    "audit:armoire-store-coverage": "node scripts/audit-armoire-store-coverage.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.3",
+    "typescript": "~5.7.3",
+    "vite": "^6.2.4",
+    "vitest": "^2.0.0",
+    "vue-tsc": "^2.2.8"
+  }
+}

@@ -1,0 +1,198 @@
+@font-face {
+  font-family: 'NS Fusion Pixel Trial';
+  src: url('/vendor/fonts/fusion-pixel-font/fusion-pixel-12px-proportional-zh_hans.otf.woff2')
+    format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NS Fusion Pixel Korean';
+  src: url('/vendor/fonts/fusion-pixel-font/fusion-pixel-12px-proportional-ko.otf.woff2')
+    format('woff2');
+  font-display: swap;
+  unicode-range: U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7AF, U+D7B0-D7FF;
+}
+
+@layer theme {
+  :root {
+    color-scheme: light;
+
+    --ns-body-background:
+      linear-gradient(
+        115deg,
+        rgba(255, 244, 251, 0.92) 0%,
+        rgba(247, 251, 255, 0.96) 52%,
+        rgba(217, 251, 251, 0.72) 100%
+      ),
+      linear-gradient(135deg, var(--ns-color-bg) 0%, #f7fbff 100%);
+    --ns-color-bg: #fbf8ff;
+    --ns-color-bg-soft: #fff4fb;
+    --ns-color-surface: rgba(255, 255, 255, 0.82);
+    --ns-color-surface-solid: #ffffff;
+    --ns-color-surface-tint: #f7efff;
+    --ns-color-surface-muted: var(--ns-color-surface-tint);
+    --ns-color-text: #241b2f;
+    --ns-color-text-muted: #584b66;
+    --ns-color-border: rgba(88, 68, 105, 0.18);
+    --ns-color-border-strong: rgba(88, 68, 105, 0.32);
+    --ns-large-panel-border-width: 1px;
+    --ns-large-panel-border-color: var(--ns-color-border);
+    --ns-large-panel-border-radius: 0;
+    --ns-color-accent: #ef6fb2;
+    --ns-color-accent-strong: #d94d9d;
+    --ns-color-accent-soft: #ffe1f1;
+    --ns-color-on-accent: #ffffff;
+    --ns-color-cyan: #63d9dc;
+    --ns-color-cyan-soft: #d9fbfb;
+    --ns-color-warning: #f1a748;
+    --ns-color-danger: #d64f72;
+    --ns-color-success: #39a887;
+    --ns-glamour-workspace-bg: #fff9fd;
+    --ns-glamour-template-preview-bg: #fff9fd;
+    --ns-glamour-template-canvas-bg: #ffffff;
+
+    --ns-font-sans: 'Trebuchet MS', Tahoma, 'Microsoft YaHei', 'PingFang SC', sans-serif;
+    --ns-font-decorative:
+      'NS Fusion Pixel Korean', 'NS Fusion Pixel Trial', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif;
+    --ns-font-mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+    --ns-font-ui: var(--ns-font-sans);
+    --ns-font-pixel: var(--ns-font-decorative);
+    --ns-font-data: var(--ns-font-ui);
+    --ns-font-display: var(--ns-font-pixel);
+
+    --ns-radius-xs: 0;
+    --ns-radius-sm: 0;
+    --ns-radius-md: 0;
+    --ns-radius-lg: 0;
+    --ns-radius-pill: 0;
+
+    --ns-space-1: 4px;
+    --ns-space-2: 8px;
+    --ns-space-3: 12px;
+    --ns-space-4: 16px;
+    --ns-space-5: 24px;
+    --ns-space-6: 32px;
+    --ns-space-7: 48px;
+    --ns-space-8: 64px;
+
+    --ns-shadow-soft: 6px 6px 0 rgba(42, 33, 56, 0.12);
+    --ns-shadow-panel: 4px 4px 0 rgba(42, 33, 56, 0.1);
+    --ns-focus-ring: 0 0 0 3px rgba(99, 217, 220, 0.72);
+    --ns-control-inset-shadow: 2px 2px 0 rgba(42, 33, 56, 0.12) inset;
+    --ns-heading-bloom-color: var(--ns-color-text);
+    --ns-heading-bloom-shadow: none;
+    --ns-control-caret-box-size: 16px;
+    --ns-control-caret-box-right: 9px;
+    --ns-select-caret-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23241b2f' viewBox='0 0 24 24'%3E%3Cpath d='M5 8h14v4h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5V8Z'/%3E%3C/svg%3E");
+    --ns-select-caret-size: 13px;
+    --ns-select-caret-right: 10.5px;
+    --ns-select-padding-start: 10px;
+    --ns-select-padding-end: 40px;
+    --ns-scrollbar-size: 12px;
+    --ns-scrollbar-compact-size: 8px;
+    --ns-scroll-track: #b8d5df;
+    --ns-scroll-thumb: #d88bd8;
+    --ns-scroll-thumb-hover: #c875cf;
+
+    --ns-top-nav-bg:
+      linear-gradient(90deg, rgba(255, 233, 246, 0.9), rgba(224, 249, 255, 0.92)),
+      rgba(255, 255, 255, 0.88);
+    --ns-top-nav-popup-gap: 12px;
+    --ns-top-nav-config-width: 320px;
+    --ns-pixel-border: rgba(42, 33, 56, 0.9);
+    --ns-pixel-border-soft: rgba(42, 33, 56, 0.36);
+    --ns-pixel-border-accent: rgba(239, 111, 178, 0.6);
+    --ns-pixel-border-cyan: rgba(99, 217, 220, 0.5);
+    --ns-pixel-divider: rgba(42, 33, 56, 0.28);
+    --ns-pixel-surface: rgba(255, 255, 255, 0.82);
+    --ns-pixel-icon-filter: none;
+    --ns-pixel-window-bg: rgba(255, 255, 255, 0.98);
+    --ns-pixel-window-bar-bg: linear-gradient(90deg, #ffe9f6, #e1fbff);
+    --ns-pixel-window-title-color: var(--ns-color-text);
+    --ns-pixel-window-title-shadow: none;
+    --ns-pixel-window-icon-bg: var(--ns-color-text);
+    --ns-pixel-window-icon-border: 0 solid transparent;
+    --ns-pixel-window-icon-shadow: none;
+    --ns-pixel-window-control-bg: var(--ns-pixel-surface);
+    --ns-pixel-window-control-border: var(--ns-pixel-border);
+    --ns-pixel-window-control-color: var(--ns-color-text);
+    --ns-pixel-window-control-shadow: 0 0 0 transparent;
+    --ns-pixel-window-control-mark-shadow: none;
+    --ns-pixel-hover-surface: #ffe8f6;
+    --ns-pixel-pink-surface: #fff0f8;
+    --ns-pixel-cyan-surface: #d9fbff;
+    --ns-pixel-warm-surface: #fffaf0;
+    --ns-pixel-muted: rgba(88, 68, 105, 0.72);
+    --ns-pixel-disabled: rgba(88, 68, 105, 0.56);
+    --ns-pixel-nav-shadow: 0 2px 0 rgba(42, 33, 56, 0.08);
+    --ns-pixel-button-shadow: 3px 3px 0 rgba(42, 33, 56, 0.16);
+    --ns-pixel-button-shadow-hover: 4px 4px 0 rgba(42, 33, 56, 0.18);
+    --ns-pixel-soft-shadow: 2px 2px 0 rgba(42, 33, 56, 0.1);
+    --ns-pixel-window-shadow: 6px 6px 0 rgba(42, 33, 56, 0.16);
+    --ns-top-nav-menu-icon-filter: none;
+    --ns-notebook-ink: #141414;
+    --ns-notebook-muted: #655f6f;
+    --ns-notebook-line: rgba(0, 0, 0, 0.58);
+    --ns-notebook-paper: #fffdf7;
+    --ns-notebook-fold: #ece7f1;
+    --ns-notebook-fold-shadow: rgba(70, 60, 84, 0.18);
+    --ns-notebook-border: #000000;
+    --ns-notebook-cutout: var(--ns-pixel-window-bg);
+    --ns-notebook-mark-bg: var(--ns-notebook-paper);
+    --ns-notebook-accent: var(--ns-color-accent);
+    --ns-notebook-shadow: 4px 4px 0 rgba(0, 0, 0, 0.18);
+    --ns-status-info-border: rgba(99, 217, 220, 0.46);
+    --ns-status-info-bg: var(--ns-color-cyan-soft);
+    --ns-status-info-text: #237579;
+    --ns-status-success-border: rgba(57, 168, 135, 0.42);
+    --ns-status-success-bg: rgba(57, 168, 135, 0.12);
+    --ns-status-warning-border: rgba(241, 167, 72, 0.48);
+    --ns-status-warning-bg: rgba(241, 167, 72, 0.14);
+    --ns-status-warning-text: #a86b1b;
+    --ns-status-danger-border: rgba(214, 79, 114, 0.52);
+    --ns-status-danger-bg: rgba(214, 79, 114, 0.12);
+    --ns-status-danger-text: #b33a5e;
+
+    --ns-home-background:
+      linear-gradient(rgba(255, 255, 255, 0.55) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.55) 1px, transparent 1px),
+      linear-gradient(
+        120deg,
+        rgba(255, 223, 242, 0.92) 0%,
+        rgba(255, 248, 253, 0.86) 46%,
+        rgba(220, 250, 252, 0.94) 100%
+      ),
+      linear-gradient(135deg, #fff1f9 0%, #eefcff 100%);
+    --ns-home-top-bar-bg: rgba(255, 255, 255, 0.72);
+    --ns-home-top-bar-border: rgba(239, 111, 178, 0.28);
+    --ns-home-top-bar-shadow: 0 14px 36px rgba(239, 111, 178, 0.14);
+    --ns-home-title-shadow:
+      3px 3px 0 rgba(99, 217, 220, 0.42), -2px -2px 0 rgba(255, 255, 255, 0.82);
+    --ns-home-character-bg:
+      linear-gradient(135deg, rgba(255, 255, 255, 0.78), rgba(217, 251, 251, 0.72)),
+      repeating-linear-gradient(0deg, transparent 0 6px, rgba(239, 111, 178, 0.08) 6px 7px);
+    --ns-home-character-border: rgba(92, 37, 80, 0.85);
+    --ns-home-character-shadow:
+      10px 10px 0 rgba(99, 217, 220, 0.38), 0 22px 55px rgba(70, 45, 90, 0.18);
+    --ns-home-floating-bg: rgba(255, 255, 255, 0.68);
+    --ns-home-floating-border: rgba(92, 37, 80, 0.72);
+    --ns-home-floating-shadow: 6px 6px 0 rgba(99, 217, 220, 0.32);
+
+    --ns-content-width: 1120px;
+    --ns-animation: 420ms;
+    --ns-animation-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --ns-animation-fast: 260ms;
+    --ns-transition-fast: 140ms ease;
+    --ns-transition: 220ms ease;
+  }
+
+  :root:lang(ja) {
+    --ns-font-sans: 'Trebuchet MS', Tahoma, 'Yu Gothic UI', Meiryo, 'Hiragino Sans', sans-serif;
+  }
+
+  :root:lang(ko) {
+    --ns-font-sans:
+      'Trebuchet MS', Tahoma, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  }
+
+}

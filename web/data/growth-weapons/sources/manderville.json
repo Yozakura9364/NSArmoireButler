@@ -1,0 +1,1496 @@
+{
+  "schemaVersion": "armoire.growthWeaponSource.v1",
+  "seriesId": "manderville",
+  "name": "Manderville 曼德维尔武器",
+  "note": "初始(i615) → 惊异(i630) → 威严(i645) → 盈满(i665);每阶段需对应陨石×3(各 500 诗学);升级同时依赖非著名调查员系列任务推进(不可从物品栏证明);材料全职业共享",
+  "gameVersion": "2026.07.16",
+  "auditRevision": "1c60a8bd7f27683593066ccb4536f2531a4f2159",
+  "weaponLines": [
+    {
+      "id": "pld",
+      "name": "骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3128
+          ],
+          "itemIds": [
+            38400,
+            38419
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3224
+          ],
+          "itemIds": [
+            39144,
+            39163
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3285
+          ],
+          "itemIds": [
+            39920,
+            39939
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3380
+          ],
+          "itemIds": [
+            40932,
+            40951
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "name": "战士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3129
+          ],
+          "itemIds": [
+            38402
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3225
+          ],
+          "itemIds": [
+            39146
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3286
+          ],
+          "itemIds": [
+            39922
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3381
+          ],
+          "itemIds": [
+            40934
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drk",
+      "name": "暗黑骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3130
+          ],
+          "itemIds": [
+            38406
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3226
+          ],
+          "itemIds": [
+            39150
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3287
+          ],
+          "itemIds": [
+            39926
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3382
+          ],
+          "itemIds": [
+            40938
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gnb",
+      "name": "绝枪战士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3131
+          ],
+          "itemIds": [
+            38415
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3227
+          ],
+          "itemIds": [
+            39159
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3288
+          ],
+          "itemIds": [
+            39935
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3383
+          ],
+          "itemIds": [
+            40947
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drg",
+      "name": "龙骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3132
+          ],
+          "itemIds": [
+            38403
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3228
+          ],
+          "itemIds": [
+            39147
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3289
+          ],
+          "itemIds": [
+            39923
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3384
+          ],
+          "itemIds": [
+            40935
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mnk",
+      "name": "武僧",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3133
+          ],
+          "itemIds": [
+            38401
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3229
+          ],
+          "itemIds": [
+            39145
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3290
+          ],
+          "itemIds": [
+            39921
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3385
+          ],
+          "itemIds": [
+            40933
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nin",
+      "name": "忍者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3134
+          ],
+          "itemIds": [
+            38405
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3230
+          ],
+          "itemIds": [
+            39149
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3291
+          ],
+          "itemIds": [
+            39925
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3386
+          ],
+          "itemIds": [
+            40937
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "武士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3135
+          ],
+          "itemIds": [
+            38413
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3231
+          ],
+          "itemIds": [
+            39157
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3292
+          ],
+          "itemIds": [
+            39933
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3387
+          ],
+          "itemIds": [
+            40945
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rpr",
+      "name": "钐镰客",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3136
+          ],
+          "itemIds": [
+            38418
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3232
+          ],
+          "itemIds": [
+            39162
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3293
+          ],
+          "itemIds": [
+            39938
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3388
+          ],
+          "itemIds": [
+            40950
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brd",
+      "name": "吟游诗人",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3137
+          ],
+          "itemIds": [
+            38404
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3233
+          ],
+          "itemIds": [
+            39148
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3294
+          ],
+          "itemIds": [
+            39924
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3389
+          ],
+          "itemIds": [
+            40936
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mch",
+      "name": "机工士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3138
+          ],
+          "itemIds": [
+            38407
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3234
+          ],
+          "itemIds": [
+            39151
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3295
+          ],
+          "itemIds": [
+            39927
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3390
+          ],
+          "itemIds": [
+            40939
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dnc",
+      "name": "舞者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3139
+          ],
+          "itemIds": [
+            38416
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3235
+          ],
+          "itemIds": [
+            39160
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3296
+          ],
+          "itemIds": [
+            39936
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3391
+          ],
+          "itemIds": [
+            40948
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blm",
+      "name": "黑魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3140
+          ],
+          "itemIds": [
+            38409
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3236
+          ],
+          "itemIds": [
+            39153
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3297
+          ],
+          "itemIds": [
+            39929
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3392
+          ],
+          "itemIds": [
+            40941
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smn",
+      "name": "召唤师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3141
+          ],
+          "itemIds": [
+            38410
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3237
+          ],
+          "itemIds": [
+            39154
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3298
+          ],
+          "itemIds": [
+            39930
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3393
+          ],
+          "itemIds": [
+            40942
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdm",
+      "name": "赤魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3142
+          ],
+          "itemIds": [
+            38414
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3238
+          ],
+          "itemIds": [
+            39158
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3299
+          ],
+          "itemIds": [
+            39934
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3394
+          ],
+          "itemIds": [
+            40946
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whm",
+      "name": "白魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3143
+          ],
+          "itemIds": [
+            38408
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3239
+          ],
+          "itemIds": [
+            39152
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3300
+          ],
+          "itemIds": [
+            39928
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3395
+          ],
+          "itemIds": [
+            40940
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch",
+      "name": "学者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3144
+          ],
+          "itemIds": [
+            38411
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3240
+          ],
+          "itemIds": [
+            39155
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3301
+          ],
+          "itemIds": [
+            39931
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3396
+          ],
+          "itemIds": [
+            40943
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ast",
+      "name": "占星术士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3145
+          ],
+          "itemIds": [
+            38412
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3241
+          ],
+          "itemIds": [
+            39156
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3302
+          ],
+          "itemIds": [
+            39932
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3397
+          ],
+          "itemIds": [
+            40944
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sge",
+      "name": "贤者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            3146
+          ],
+          "itemIds": [
+            38417
+          ],
+          "materials": [
+            {
+              "itemId": 38420,
+              "quantity": 3,
+              "name": "稀少陨石"
+            }
+          ]
+        },
+        {
+          "id": "wonder",
+          "order": 2,
+          "name": "惊异",
+          "achievementIds": [
+            3242
+          ],
+          "itemIds": [
+            39161
+          ],
+          "materials": [
+            {
+              "itemId": 38940,
+              "quantity": 3,
+              "name": "稀少球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "majestic",
+          "order": 3,
+          "name": "威严",
+          "achievementIds": [
+            3303
+          ],
+          "itemIds": [
+            39937
+          ],
+          "materials": [
+            {
+              "itemId": 40322,
+              "quantity": 3,
+              "name": "稀少无球粒陨石"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "order": 4,
+          "name": "盈满",
+          "achievementIds": [
+            3398
+          ],
+          "itemIds": [
+            40949
+          ],
+          "materials": [
+            {
+              "itemId": 41032,
+              "quantity": 3,
+              "name": "雏晶"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

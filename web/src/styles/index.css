@@ -1,0 +1,19 @@
+@layer reset, theme, base, layout, components, utilities;
+
+@import './reset.css' layer(reset);
+@import './theme.css' layer(theme);
+@import './base.css' layer(base);
+@import './components.css' layer(components);
+@import './animations.css';
+@import './utilities.css' layer(utilities);
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+}

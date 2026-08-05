@@ -11,3 +11,14 @@ dist/
 icon.png
 pin-small.svg
 public/web/
+.codex/
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+
+# Local cache (CSV dumps, temp scripts, downloaded data)
+.cache/
+
+# Generated catalog data (rebuilt by web/scripts/*.mjs from CSV dumps)
+web/public/data/
+web/data/growth-weapons/audit.json

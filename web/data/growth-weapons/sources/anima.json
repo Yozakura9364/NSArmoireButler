@@ -1,0 +1,1940 @@
+{
+  "schemaVersion": "armoire.growthWeaponSource.v1",
+  "seriesId": "anima",
+  "name": "Anima 魂武/元灵武器",
+  "note": "初始(i210) → 超导(i230) → 领主(i240) → 灵慧(i260) → 血族(i270) → 灵光(i275);阶段成就锚定装等经 Item.csv 核实;任务成就 1394(元灵武器研究者);材料需求全职业共享",
+  "gameVersion": "2026.07.16",
+  "auditRevision": "1c60a8bd7f27683593066ccb4536f2531a4f2159",
+  "weaponLines": [
+    {
+      "id": "pld",
+      "name": "骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1406
+          ],
+          "itemIds": [
+            13223,
+            13236
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1499
+          ],
+          "itemIds": [
+            14870,
+            14883
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1605
+          ],
+          "itemIds": [
+            15223,
+            15236
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1667
+          ],
+          "itemIds": [
+            15237,
+            15250
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1695
+          ],
+          "itemIds": [
+            15251,
+            15264
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1708
+          ],
+          "itemIds": [
+            16050,
+            16063
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mnk",
+      "name": "武僧",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1407
+          ],
+          "itemIds": [
+            13224
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1500
+          ],
+          "itemIds": [
+            14871
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1606
+          ],
+          "itemIds": [
+            15224
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1668
+          ],
+          "itemIds": [
+            15238
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1696
+          ],
+          "itemIds": [
+            15252
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1709
+          ],
+          "itemIds": [
+            16051
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "name": "战士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1408
+          ],
+          "itemIds": [
+            13225
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1501
+          ],
+          "itemIds": [
+            14872
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1607
+          ],
+          "itemIds": [
+            15225
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1669
+          ],
+          "itemIds": [
+            15239
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1697
+          ],
+          "itemIds": [
+            15253
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1710
+          ],
+          "itemIds": [
+            16052
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drg",
+      "name": "龙骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1409
+          ],
+          "itemIds": [
+            13226
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1502
+          ],
+          "itemIds": [
+            14873
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1608
+          ],
+          "itemIds": [
+            15226
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1670
+          ],
+          "itemIds": [
+            15240
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1698
+          ],
+          "itemIds": [
+            15254
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1711
+          ],
+          "itemIds": [
+            16053
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brd",
+      "name": "吟游诗人",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1410
+          ],
+          "itemIds": [
+            13227
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1503
+          ],
+          "itemIds": [
+            14874
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1609
+          ],
+          "itemIds": [
+            15227
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1671
+          ],
+          "itemIds": [
+            15241
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1699
+          ],
+          "itemIds": [
+            15255
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1712
+          ],
+          "itemIds": [
+            16054
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whm",
+      "name": "白魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1411
+          ],
+          "itemIds": [
+            13231
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1504
+          ],
+          "itemIds": [
+            14878
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1610
+          ],
+          "itemIds": [
+            15231
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1672
+          ],
+          "itemIds": [
+            15245
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1700
+          ],
+          "itemIds": [
+            15259
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1713
+          ],
+          "itemIds": [
+            16058
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blm",
+      "name": "黑魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1412
+          ],
+          "itemIds": [
+            13232
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1505
+          ],
+          "itemIds": [
+            14879
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1611
+          ],
+          "itemIds": [
+            15232
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1673
+          ],
+          "itemIds": [
+            15246
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1701
+          ],
+          "itemIds": [
+            15260
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1714
+          ],
+          "itemIds": [
+            16059
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smn",
+      "name": "召唤师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1413
+          ],
+          "itemIds": [
+            13233
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1506
+          ],
+          "itemIds": [
+            14880
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1612
+          ],
+          "itemIds": [
+            15233
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1674
+          ],
+          "itemIds": [
+            15247
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1702
+          ],
+          "itemIds": [
+            15261
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1715
+          ],
+          "itemIds": [
+            16060
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch",
+      "name": "学者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1414
+          ],
+          "itemIds": [
+            13234
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1507
+          ],
+          "itemIds": [
+            14881
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1613
+          ],
+          "itemIds": [
+            15234
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1675
+          ],
+          "itemIds": [
+            15248
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1703
+          ],
+          "itemIds": [
+            15262
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1716
+          ],
+          "itemIds": [
+            16061
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nin",
+      "name": "忍者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1415
+          ],
+          "itemIds": [
+            13228
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1508
+          ],
+          "itemIds": [
+            14875
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1614
+          ],
+          "itemIds": [
+            15228
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1676
+          ],
+          "itemIds": [
+            15242
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1704
+          ],
+          "itemIds": [
+            15256
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1717
+          ],
+          "itemIds": [
+            16055
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mch",
+      "name": "机工士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1416
+          ],
+          "itemIds": [
+            13230
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1509
+          ],
+          "itemIds": [
+            14877
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1615
+          ],
+          "itemIds": [
+            15230
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1677
+          ],
+          "itemIds": [
+            15244
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1705
+          ],
+          "itemIds": [
+            15258
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1718
+          ],
+          "itemIds": [
+            16057
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drk",
+      "name": "暗黑骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1417
+          ],
+          "itemIds": [
+            13229
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1510
+          ],
+          "itemIds": [
+            14876
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1616
+          ],
+          "itemIds": [
+            15229
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1678
+          ],
+          "itemIds": [
+            15243
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1706
+          ],
+          "itemIds": [
+            15257
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1719
+          ],
+          "itemIds": [
+            16056
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ast",
+      "name": "占星术士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1418
+          ],
+          "itemIds": [
+            13235
+          ],
+          "note": "达成 i210 需:i170(星极/灵极水晶各 1) → i200(10 指定迷宫,无素材) → i210(4 素材各 1)",
+          "materials": [
+            {
+              "itemId": 13575,
+              "quantity": 1,
+              "name": "星极水晶"
+            },
+            {
+              "itemId": 13576,
+              "quantity": 1,
+              "name": "灵极水晶"
+            },
+            {
+              "itemId": 13577,
+              "quantity": 1,
+              "name": "附魔橡胶"
+            },
+            {
+              "itemId": 13578,
+              "quantity": 1,
+              "name": "亚拉戈上级硬化药"
+            },
+            {
+              "itemId": 13579,
+              "quantity": 1,
+              "name": "神圣水"
+            },
+            {
+              "itemId": 13580,
+              "quantity": 1,
+              "name": "亚拉戈上级魔触媒"
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "order": 2,
+          "name": "超导",
+          "achievementIds": [
+            1511
+          ],
+          "itemIds": [
+            14882
+          ],
+          "materials": [
+            {
+              "itemId": 14899,
+              "quantity": 5,
+              "name": "亚拉戈绝灵油"
+            }
+          ]
+        },
+        {
+          "id": "lord",
+          "order": 3,
+          "name": "领主",
+          "achievementIds": [
+            1617
+          ],
+          "itemIds": [
+            15235
+          ],
+          "note": "水晶砂/硬灵性岩实际用量 36-60(每次分配 1 对),按上限 60 计",
+          "materials": [
+            {
+              "itemId": 15840,
+              "quantity": 60,
+              "name": "硬灵性岩"
+            },
+            {
+              "itemId": 15841,
+              "quantity": 60,
+              "name": "水晶砂"
+            }
+          ]
+        },
+        {
+          "id": "wisdom",
+          "order": 4,
+          "name": "灵慧",
+          "achievementIds": [
+            1679
+          ],
+          "itemIds": [
+            15249
+          ],
+          "materials": [
+            {
+              "itemId": 16064,
+              "quantity": 50,
+              "name": "活性化晶簇"
+            }
+          ]
+        },
+        {
+          "id": "vampire",
+          "order": 5,
+          "name": "血族",
+          "achievementIds": [
+            1707
+          ],
+          "itemIds": [
+            15263
+          ],
+          "note": "神秘结晶×15 经任务「制造新生魂石」兑换;另需 3 个指定迷宫任务道具(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16933,
+              "quantity": 15,
+              "name": "神秘结晶"
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "order": 6,
+          "name": "灵光",
+          "achievementIds": [
+            1720
+          ],
+          "itemIds": [
+            16062
+          ],
+          "note": "另需完成 12 个指定讨伐歼灭战(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 16934,
+              "quantity": 1,
+              "name": "古代附魔墨水"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

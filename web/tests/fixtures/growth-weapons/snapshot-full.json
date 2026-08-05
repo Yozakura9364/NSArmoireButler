@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "nsarmoire.snapshot.v1",
+  "source": "local-helper",
+  "generatedAt": "2026-07-31T00:00:00.000Z",
+  "character": {
+    "name": "测试角色",
+    "world": "红玉海"
+  },
+  "items": [
+    {
+      "itemId": 1675,
+      "hq": false,
+      "quantity": 1,
+      "container": "armoury",
+      "containerName": "兵装库",
+      "slotIndex": 0,
+      "inventoryType": 1001
+    },
+    {
+      "itemId": 1675,
+      "hq": false,
+      "quantity": 1,
+      "container": "inventory",
+      "containerName": "背包",
+      "slotIndex": 12,
+      "inventoryType": 0
+    }
+  ],
+  "materials": [
+    {
+      "itemId": 5001,
+      "quantity": 4,
+      "container": "inventory",
+      "containerName": "背包",
+      "slotIndex": 3,
+      "inventoryType": 0
+    }
+  ],
+  "achievementProbe": {
+    "status": "ready",
+    "unlockedAchievementIds": [129, 130, 131],
+    "capturedAt": "2026-07-31T00:00:00.000Z"
+  },
+  "materialScan": {
+    "status": "ready",
+    "scannedContainers": ["inventory", "armoury", "saddlebag", "retainer"],
+    "unavailableContainers": [],
+    "retainerCoverage": {
+      "knownRetainerCount": 2,
+      "scannedRetainerCount": 2
+    },
+    "capturedAt": "2026-07-31T00:00:00.000Z"
+  }
+}
