@@ -27,7 +27,7 @@ internal static class Program
             options.WebRoot);
 
         var app = new App(snapshotService, server);
-        var window = new MainWindow(options.WorkbenchUrl);
+        var window = new MainWindow(options.WorkbenchUrl, new ReleaseUpdateChecker());
         server.ShutdownRequested += () =>
         {
             app.Dispatcher.BeginInvoke(() =>

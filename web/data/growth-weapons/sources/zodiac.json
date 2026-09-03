@@ -1,0 +1,1366 @@
+{
+  "schemaVersion": "nsarmoire.growthWeaponSource.v1",
+  "seriesId": "zodiac",
+  "name": "Zodiac 上古武器/黄道武器",
+  "note": "初始(i80) → 魂灵(i100) → 新星(i110) → 镇魂(i115) → 黄道(i125) → 本我(i135);中间阶段成就为全职业共享,不挂到逐线判定(避免一线完成误判全线);仅初始阶段有逐职业成就;魂晶需求已核实,其余素材待回填",
+  "gameVersion": "2026.07.16",
+  "auditRevision": "1c60a8bd7f27683593066ccb4536f2531a4f2159",
+  "weaponLines": [
+    {
+      "id": "pld",
+      "name": "骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            129
+          ],
+          "itemIds": [
+            1675,
+            2306
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7834,
+            7843
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7863,
+            7872
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8649,
+            8658
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9491,
+            9500
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10054,
+            10063
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "mnk",
+      "name": "武僧",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            130
+          ],
+          "itemIds": [
+            1746
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7835
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7864
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8650
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9492
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10055
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "name": "战士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            131
+          ],
+          "itemIds": [
+            1816
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7836
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7865
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8651
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9493
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10056
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "drg",
+      "name": "龙骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            132
+          ],
+          "itemIds": [
+            1885
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7837
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7866
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8652
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9494
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10057
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "brd",
+      "name": "吟游诗人",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            133
+          ],
+          "itemIds": [
+            1955
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7838
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7867
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8653
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9495
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10058
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "whm",
+      "name": "白魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            134
+          ],
+          "itemIds": [
+            2052
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7839
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7868
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8654
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9496
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10059
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "blm",
+      "name": "黑魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            135
+          ],
+          "itemIds": [
+            2140
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7840
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7869
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8655
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9497
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10060
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "smn",
+      "name": "召唤师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            597
+          ],
+          "itemIds": [
+            2213
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7841
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7870
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8656
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9498
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10061
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "sch",
+      "name": "学者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            598
+          ],
+          "itemIds": [
+            2214
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            7842
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            7871
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            8657
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9499
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10062
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "id": "nin",
+      "name": "忍者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            1053
+          ],
+          "itemIds": [
+            7888
+          ],
+          "note": "需完成上古武器任务链;各职业需 2 件专精制作素材(种类按职业不同,待回填)",
+          "materials": []
+        },
+        {
+          "id": "soul",
+          "order": 2,
+          "name": "魂灵",
+          "achievementIds": [],
+          "itemIds": [
+            9252
+          ],
+          "note": "阶段成就为全职业共享(925 黄道之光),不用于逐线判定;需 12 种魂晶各 1(共享成就 925)",
+          "materials": [
+            {
+              "itemId": 7856,
+              "quantity": 1,
+              "name": "白羊之魂晶"
+            },
+            {
+              "itemId": 7855,
+              "quantity": 1,
+              "name": "金牛之魂晶"
+            },
+            {
+              "itemId": 7857,
+              "quantity": 1,
+              "name": "双子之魂晶"
+            },
+            {
+              "itemId": 7862,
+              "quantity": 1,
+              "name": "巨蟹之魂晶"
+            },
+            {
+              "itemId": 7858,
+              "quantity": 1,
+              "name": "狮子之魂晶"
+            },
+            {
+              "itemId": 7851,
+              "quantity": 1,
+              "name": "室女之魂晶"
+            },
+            {
+              "itemId": 7861,
+              "quantity": 1,
+              "name": "天秤之魂晶"
+            },
+            {
+              "itemId": 7852,
+              "quantity": 1,
+              "name": "天蝎之魂晶"
+            },
+            {
+              "itemId": 7860,
+              "quantity": 1,
+              "name": "人马之魂晶"
+            },
+            {
+              "itemId": 7854,
+              "quantity": 1,
+              "name": "摩羯之魂晶"
+            },
+            {
+              "itemId": 7853,
+              "quantity": 1,
+              "name": "宝瓶之魂晶"
+            },
+            {
+              "itemId": 7859,
+              "quantity": 1,
+              "name": "双鱼之魂晶"
+            }
+          ]
+        },
+        {
+          "id": "nova",
+          "order": 3,
+          "name": "新星",
+          "achievementIds": [],
+          "itemIds": [
+            9253
+          ],
+          "note": "共享成就 926 群星之光;需 9 本黄道文书(重要物品,不可从物品栏扫描)(共享成就 926)",
+          "materials": []
+        },
+        {
+          "id": "zodiac",
+          "order": 4,
+          "name": "镇魂",
+          "achievementIds": [],
+          "itemIds": [
+            9254
+          ],
+          "note": "共享成就 1028 镇魂之光;需刷光(灵魂凝聚度,不可从物品栏证明)(共享成就 1028)",
+          "materials": []
+        },
+        {
+          "id": "weapon",
+          "order": 5,
+          "name": "黄道",
+          "achievementIds": [],
+          "itemIds": [
+            9501
+          ],
+          "note": "共享成就 1054 重生的黄道武器;需刷光与任务推进(不可从物品栏证明)(共享成就 1054)",
+          "materials": []
+        },
+        {
+          "id": "anima_self",
+          "order": 6,
+          "name": "本我",
+          "achievementIds": [],
+          "itemIds": [
+            10064
+          ],
+          "note": "共享成就 1081 本我觉醒;本我阶段素材需求待核实回填(共享成就 1081)",
+          "materials": []
+        }
+      ]
+    }
+  ]
+}

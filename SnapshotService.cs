@@ -11,8 +11,10 @@ internal sealed class SnapshotService : IDisposable
     private InventoryMemoryReader? inventoryReader;
     private RetainerMemoryReader? retainerReader;
     private CabinetMemoryReader? cabinetReader;
+    private AchievementMemoryReader? achievementReader;
     private readonly RetainerInventoryCache retainerInventoryCache = new();
     private readonly ArmoireCatalogLookup catalogLookup = ArmoireCatalogLookup.LoadDefault();
+    private readonly GrowthWeaponCatalogLookup growthWeaponCatalog = GrowthWeaponCatalogLookup.LoadDefault();
     private readonly GameProcessLocator processLocator;
     private int? selectedPid;
     private bool gameProcessFound;
@@ -59,8 +61,9 @@ internal sealed class SnapshotService : IDisposable
             var retainerResult = SafeReadRetainers();
             var cabinetResult = SafeReadCabinet();
             var characterResult = SafeReadCharacter();
+            var achievementResult = SafeReadAchievement();
             retainerInventoryCache.UpdateFromCurrentRetainer(inventoryResult, retainerResult);
-            return BuildProbe(characterResult, inventoryResult, retainerResult, cabinetResult);
+            return BuildProbe(characterResult, inventoryResult, retainerResult, cabinetResult, achievementResult);
         }
     }
 
@@ -185,7 +188,15 @@ internal sealed class SnapshotService : IDisposable
                 Source: "local-helper",
                 GeneratedAt: DateTimeOffset.UtcNow.ToString("O"),
                 Character: ToCharacter(characterResult),
-                Items: items);
+                Items: items,
+                Materials: CollectGrowthWeaponMaterials(inventoryResult),
+                AchievementProbe: SafeReadAchievement() is { } achievementProbe
+                    ? new ArmoireAchievementProbe(
+                        Status: ToContractProbeStatus(achievementProbe.Status),
+                        UnlockedAchievementIds: achievementProbe.UnlockedAchievementIds,
+                        CapturedAt: achievementProbe.CapturedAt)
+                    : null,
+                MaterialScan: ToMaterialScan(inventoryResult, retainerResult));
         }
     }
 
@@ -271,6 +282,15 @@ internal sealed class SnapshotService : IDisposable
         {
             cabinetReader = null;
         }
+
+        try
+        {
+            achievementReader = new AchievementMemoryReader(process);
+        }
+        catch
+        {
+            achievementReader = null;
+        }
     }
 
     private void ResetReader()
@@ -285,6 +305,8 @@ internal sealed class SnapshotService : IDisposable
         retainerReader = null;
         cabinetReader?.Dispose();
         cabinetReader = null;
+        achievementReader?.Dispose();
+        achievementReader = null;
         retainerInventoryCache.Clear();
     }
 
@@ -324,7 +346,8 @@ internal sealed class SnapshotService : IDisposable
         CharacterReadResult? characterResult,
         InventoryReadResult? inventoryResult,
         RetainerReadResult? retainerResult,
-        CabinetReadResult? cabinetResult)
+        CabinetReadResult? cabinetResult,
+        AchievementProbeResult? achievementResult)
     {
         var character = characterResult is null
             ? new CharacterProbeResult(
@@ -425,7 +448,7 @@ internal sealed class SnapshotService : IDisposable
                 UpdatedAt: entry.UpdatedAt.ToString("O")))
             .ToArray();
 
-        var snapshotContentHash = BuildSnapshotContentHash(dresserItems, cabinetResult, inventoryResult);
+        var snapshotContentHash = BuildSnapshotContentHash(dresserItems, cabinetResult, inventoryResult, achievementResult);
 
         return new HelperProbe(
             Ok: true,
@@ -442,13 +465,15 @@ internal sealed class SnapshotService : IDisposable
             InventoryContainerTableLocated: inventoryResult?.ContainerTableLocated ?? false,
             Retainers: retainers,
             RetainerCaches: retainerCaches,
-            Containers: containers);
+            Containers: containers,
+            Achievement: achievementResult);
     }
 
     private string BuildSnapshotContentHash(
         IReadOnlyList<DresserItem> dresserItems,
         CabinetReadResult? cabinetResult,
-        InventoryReadResult? inventoryResult)
+        InventoryReadResult? inventoryResult,
+        AchievementProbeResult? achievementResult)
     {
         var builder = new StringBuilder();
         builder.AppendLine("nsarmoire-probe-content-v1");
@@ -493,6 +518,28 @@ internal sealed class SnapshotService : IDisposable
                 .ThenBy(item => item.ItemId))
             {
                 AppendInventoryItemHash(builder, "R", item, entry.RetainerId.ToString());
+            }
+        }
+
+        foreach (var material in (CollectGrowthWeaponMaterials(inventoryResult) ?? Array.Empty<ArmoireMaterial>())
+            .OrderBy(item => item.RetainerId ?? string.Empty)
+            .ThenBy(item => item.InventoryType)
+            .ThenBy(item => item.SlotIndex)
+            .ThenBy(item => item.ItemId))
+        {
+            builder.Append("M|")
+                .Append(material.RetainerId ?? string.Empty).Append('|')
+                .Append(material.InventoryType).Append('|')
+                .Append(material.SlotIndex).Append('|')
+                .Append(material.ItemId).Append('|')
+                .Append(material.Quantity?.ToString() ?? string.Empty).AppendLine();
+        }
+
+        if (achievementResult is not null)
+        {
+            foreach (var achievementId in achievementResult.UnlockedAchievementIds.OrderBy(id => id))
+            {
+                builder.Append("A|").Append(achievementId).AppendLine();
             }
         }
 
@@ -586,6 +633,70 @@ internal sealed class SnapshotService : IDisposable
         }
     }
 
+    private AchievementProbeResult? SafeReadAchievement()
+    {
+        if (achievementReader is null || growthWeaponCatalog.AchievementIds.Count == 0)
+        {
+            // 没有成长武器目录时不输出成就字段,避免"零解锁"被误判为全部未完成。
+            return null;
+        }
+
+        try
+        {
+            return achievementReader.Read(growthWeaponCatalog.AchievementIds);
+        }
+        catch
+        {
+            return null;
+        }
+    }
+
+    private IReadOnlyList<ArmoireMaterial>? CollectGrowthWeaponMaterials(InventoryReadResult? inventoryResult)
+    {
+        if (growthWeaponCatalog.MaterialItemIds.Count == 0)
+        {
+            return null;
+        }
+
+        var materials = new List<ArmoireMaterial>();
+        if (inventoryResult is not null)
+        {
+            materials.AddRange(inventoryResult.Containers
+                .SelectMany(container => container.Items)
+                .Where(item => item.Container != "retainer" && growthWeaponCatalog.IsGrowthWeaponMaterial(item.ItemId))
+                .Select(item => ToMaterial(item)));
+        }
+
+        materials.AddRange(retainerInventoryCache.Entries
+            .SelectMany(entry => entry.Items
+                .Where(item => growthWeaponCatalog.IsGrowthWeaponMaterial(item.ItemId))
+                .Select(item => ToMaterial(
+                    item,
+                    retainerId: entry.RetainerId.ToString(),
+                    retainerName: entry.RetainerName,
+                    retainerSlot: entry.Slot))));
+
+        return materials;
+    }
+
+    private static ArmoireMaterial ToMaterial(
+        InventoryItemRecord item,
+        string? retainerId = null,
+        string? retainerName = null,
+        int? retainerSlot = null)
+    {
+        return new ArmoireMaterial(
+            ItemId: item.ItemId,
+            Quantity: item.Quantity,
+            Container: item.Container,
+            ContainerName: item.ContainerName,
+            SlotIndex: item.SlotIndex,
+            InventoryType: item.InventoryType,
+            RetainerId: retainerId,
+            RetainerName: retainerName,
+            RetainerSlot: retainerSlot);
+    }
+
     private IReadOnlyList<DresserItem> SafeReadDresserItems()
     {
         if (reader is null)
@@ -665,6 +776,72 @@ internal sealed class SnapshotService : IDisposable
             Name: name,
             World: world,
             DataCenter: null);
+    }
+
+    private static string ToContractProbeStatus(string diagnosticStatus)
+        => diagnosticStatus switch
+        {
+            "ready" => "ready",
+            "requested" => "partial",
+            "not_loaded" => "unavailable",
+            _ => "unavailable"
+        };
+
+    private static ArmoireMaterialScan? ToMaterialScan(
+        InventoryReadResult? inventoryResult,
+        RetainerReadResult? retainerResult)
+    {
+        var scannedContainers = new List<string>();
+        var unavailableContainers = new List<string>();
+
+        if (inventoryResult is not null)
+        {
+            foreach (var container in inventoryResult.Containers)
+            {
+                if (!container.Located)
+                {
+                    continue;
+                }
+                var containerKind = container.Container;
+                if (string.IsNullOrWhiteSpace(containerKind))
+                {
+                    continue;
+                }
+                if (container.Loaded)
+                {
+                    if (!scannedContainers.Contains(containerKind))
+                    {
+                        scannedContainers.Add(containerKind);
+                    }
+                }
+                else if (!unavailableContainers.Contains(containerKind))
+                {
+                    unavailableContainers.Add(containerKind);
+                }
+            }
+        }
+
+        if (retainerResult is { Retainers.Count: > 0 } && !scannedContainers.Contains("retainer"))
+        {
+            scannedContainers.Add("retainer");
+        }
+
+        var coverage = retainerResult is null
+            ? null
+            : new ArmoireRetainerCoverage(
+                KnownRetainerCount: retainerResult.Retainers.Count,
+                ScannedRetainerCount: retainerResult.Retainers.Count(retainer => retainer.IsActive));
+
+        var status = unavailableContainers.Count > 0
+            ? "partial"
+            : scannedContainers.Count > 0 ? "ready" : "unavailable";
+
+        return new ArmoireMaterialScan(
+            Status: status,
+            ScannedContainers: scannedContainers,
+            UnavailableContainers: unavailableContainers,
+            RetainerCoverage: coverage,
+            CapturedAt: DateTimeOffset.UtcNow.ToString("O"));
     }
 }
 

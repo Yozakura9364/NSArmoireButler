@@ -2773,6 +2773,72 @@ export const armoireUiMessages: UiMessageMap = {
     ja: '素材不足は不明(走査が不完全)',
     ko: '재료 부족분 알 수 없음(스캔 불완전)'
   }),
+  'nsarmoire.growthWeapon.target': msg({
+    zh: '目标',
+    en: 'Target',
+    ja: '目標',
+    ko: '목표'
+  }),
+  'nsarmoire.growthWeapon.target.all': msg({
+    zh: '全部',
+    en: 'All',
+    ja: 'すべて',
+    ko: '전체'
+  }),
+  'nsarmoire.growthWeapon.target.scope': msg({
+    zh: '范围',
+    en: 'Scope',
+    ja: '対象範囲',
+    ko: '범위'
+  }),
+  'nsarmoire.growthWeapon.target.series': msg({
+    zh: '系列',
+    en: 'Series',
+    ja: 'シリーズ',
+    ko: '시리즈'
+  }),
+  'nsarmoire.growthWeapon.target.job': msg({
+    zh: '职业',
+    en: 'Job',
+    ja: 'ジョブ',
+    ko: '직업'
+  }),
+  'nsarmoire.growthWeapon.target.stage': msg({
+    zh: '目标阶段',
+    en: 'Target stage',
+    ja: '目標段階',
+    ko: '목표 단계'
+  }),
+  'nsarmoire.growthWeapon.target.finalStage': msg({
+    zh: '最终阶段',
+    en: 'Final stage',
+    ja: '最終段階',
+    ko: '최종 단계'
+  }),
+  'nsarmoire.growthWeapon.lineCompleted': msg({
+    zh: '已完成',
+    en: 'Completed',
+    ja: '完了',
+    ko: '완료'
+  }),
+  'nsarmoire.growthWeapon.lineUnknown': msg({
+    zh: '进度未知',
+    en: 'Unknown progress',
+    ja: '進行状況不明',
+    ko: '진행 상황 알 수 없음'
+  }),
+  'nsarmoire.growthWeapon.deficitTotal': msg({
+    zh: '确定缺口合计',
+    en: 'Definite deficit total',
+    ja: '確定不足合計',
+    ko: '확정 부족 합계'
+  }),
+  'nsarmoire.growthWeapon.materialsUnknown': msg({
+    zh: '素材缺口未知(成就或扫描未就绪)',
+    en: 'Material shortage unknown (achievements or scan not ready)',
+    ja: '素材不足は不明(実績または走査が未準備)',
+    ko: '재료 부족분 알 수 없음(업적 또는 스캔 미준비)'
+  }),
   'nsarmoire.snapshotDiff.title': msg({
     zh: '快照对比',
     en: 'Snapshot diff',

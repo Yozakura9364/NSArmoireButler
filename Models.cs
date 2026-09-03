@@ -2,7 +2,10 @@ namespace NightingaleSilence.NSArmoire.Helper;
 
 internal static class ArmoireContracts
 {
-    public const string SnapshotSchemaVersion = "nsarmoire.snapshot.v1";
+    public const string SnapshotSchemaVersion = "armoire.snapshot.v1";
+
+    // 旧版 nsarmoire.* schema 名；写入方只产出新名，读取方应同时接受旧名。
+    public const string LegacySnapshotSchemaVersion = "nsarmoire.snapshot.v1";
     public const string HelperVersion = "0.5.2";
 }
 
@@ -21,6 +24,33 @@ internal sealed record ArmoireOwnedItem(
     int? RetainerSlot = null,
     uint? CabinetId = null);
 
+internal sealed record ArmoireMaterial(
+    uint ItemId,
+    int? Quantity,
+    string Container,
+    string? ContainerName,
+    int? SlotIndex,
+    uint? InventoryType = null,
+    string? RetainerId = null,
+    string? RetainerName = null,
+    int? RetainerSlot = null);
+
+internal sealed record ArmoireAchievementProbe(
+    string Status,
+    IReadOnlyList<uint> UnlockedAchievementIds,
+    string CapturedAt);
+
+internal sealed record ArmoireRetainerCoverage(
+    int KnownRetainerCount,
+    int ScannedRetainerCount);
+
+internal sealed record ArmoireMaterialScan(
+    string Status,
+    IReadOnlyList<string> ScannedContainers,
+    IReadOnlyList<string> UnavailableContainers,
+    ArmoireRetainerCoverage? RetainerCoverage,
+    string CapturedAt);
+
 internal sealed record ArmoireCharacter(
     string? Id,
     string? Name,
@@ -32,7 +62,10 @@ internal sealed record ArmoireSnapshot(
     string Source,
     string GeneratedAt,
     ArmoireCharacter? Character,
-    IReadOnlyList<ArmoireOwnedItem> Items);
+    IReadOnlyList<ArmoireOwnedItem> Items,
+    IReadOnlyList<ArmoireMaterial>? Materials = null,
+    ArmoireAchievementProbe? AchievementProbe = null,
+    ArmoireMaterialScan? MaterialScan = null);
 
 internal sealed record HelperHealth(
     bool Ok,
@@ -75,7 +108,8 @@ internal sealed record HelperProbe(
     bool InventoryContainerTableLocated,
     IReadOnlyList<RetainerProbeResult> Retainers,
     IReadOnlyList<RetainerCacheProbeResult> RetainerCaches,
-    IReadOnlyList<ContainerProbeResult> Containers);
+    IReadOnlyList<ContainerProbeResult> Containers,
+    AchievementProbeResult? Achievement = null);
 
 internal sealed record ContainerProbeResult(
     string Key,

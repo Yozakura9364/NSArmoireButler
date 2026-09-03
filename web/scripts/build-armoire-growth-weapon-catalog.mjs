@@ -179,6 +179,13 @@ function validateSource(source, errors) {
             if (!Number.isInteger(material.quantity) || material.quantity <= 0) {
               errors.push(`阶段 ${line.id}/${stage.id ?? '?'} 素材 quantity 应为正整数(拒绝负数量/零)`)
             }
+            if (
+              material.scope !== undefined &&
+              material.scope !== 'perWeapon' &&
+              material.scope !== 'once'
+            ) {
+              errors.push(`阶段 ${line.id}/${stage.id ?? '?'} 素材 scope 应为 perWeapon 或 once`)
+            }
           }
         }
       }

@@ -47,7 +47,7 @@ function getQuantity(material: ArmoireMaterial): number {
   return material.quantity && material.quantity > 0 ? material.quantity : 1
 }
 
-function sumMaterials(materials: readonly ArmoireMaterial[]): Map<number, number> {
+export function sumMaterials(materials: readonly ArmoireMaterial[]): Map<number, number> {
   const result = new Map<number, number>()
 
   for (const material of materials) {
@@ -57,25 +57,7 @@ function sumMaterials(materials: readonly ArmoireMaterial[]): Map<number, number
   return result
 }
 
-function sumRequirements(
-  stages: readonly ArmoireGrowthWeaponStage[]
-): Map<number, number> {
-  const result = new Map<number, number>()
-
-  for (const stage of stages) {
-    for (const material of stage.materials) {
-      if (material.itemId <= 0 || material.quantity <= 0) {
-        continue
-      }
-
-      result.set(material.itemId, (result.get(material.itemId) ?? 0) + material.quantity)
-    }
-  }
-
-  return result
-}
-
-function getCompletedStageIndex(
+export function getCompletedStageIndex(
   stages: readonly ArmoireGrowthWeaponStage[],
   unlockedAchievementIds: ReadonlySet<number>
 ): number {
@@ -91,7 +73,7 @@ function getCompletedStageIndex(
   return completedIndex
 }
 
-function getStageStatus(
+export function getStageStatus(
   index: number,
   completedIndex: number,
   achievementStatus: ArmoireGrowthWeaponProgress['achievementStatus']
@@ -184,8 +166,7 @@ export function analyzeGrowthWeaponProgress(
 
   for (const catalogSeries of catalog?.series ?? []) {
     const weaponLines: ArmoireGrowthWeaponLineProgress[] = []
-
-    for (const line of catalogSeries.weaponLines) {
+    const lineStates = catalogSeries.weaponLines.map((line) => {
       const { progress, completedIndex } = analyzeLine(
         snapshot,
         line,
@@ -193,17 +174,42 @@ export function analyzeGrowthWeaponProgress(
         unlockedAchievementIds
       )
       weaponLines.push(progress)
-
       const stages = [...line.stages].sort((left, right) => left.order - right.order)
-      const remainingStages =
-        achievementStatus === 'ready' && completedIndex >= 0
-          ? stages.slice(completedIndex + 1)
-          : achievementStatus === 'ready'
-            ? stages
-            : stages
-      const requirements = sumRequirements(remainingStages)
-      for (const [itemId, quantity] of requirements) {
-        remainingRequirements.set(itemId, (remainingRequirements.get(itemId) ?? 0) + quantity)
+      return { stages, completedIndex }
+    })
+
+    // Definite remaining requirements need a ready achievement probe; unknown
+    // progress contributes nothing (T13/R3). One-time materials count at most
+    // once per series and are satisfied once any line completed their stage.
+    if (achievementStatus === 'ready') {
+      const seriesCompletedStageIds = new Set<string>()
+      for (const { stages, completedIndex } of lineStates) {
+        for (let index = 0; index <= completedIndex && index < stages.length; index += 1) {
+          seriesCompletedStageIds.add(stages[index].id)
+        }
+      }
+      const onceAdded = new Set<string>()
+
+      for (const { stages, completedIndex } of lineStates) {
+        for (let index = completedIndex + 1; index < stages.length; index += 1) {
+          const stage = stages[index]
+          for (const material of stage.materials) {
+            if (material.itemId <= 0 || material.quantity <= 0) {
+              continue
+            }
+            if (material.scope === 'once') {
+              const onceKey = `${stage.id}:${material.itemId}`
+              if (seriesCompletedStageIds.has(stage.id) || onceAdded.has(onceKey)) {
+                continue
+              }
+              onceAdded.add(onceKey)
+            }
+            remainingRequirements.set(
+              material.itemId,
+              (remainingRequirements.get(material.itemId) ?? 0) + material.quantity
+            )
+          }
+        }
       }
     }
 

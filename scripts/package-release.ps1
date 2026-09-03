@@ -1,7 +1,6 @@
 param(
   [string]$Version = "0.5.2",
-  [string]$Runtime = "win-x64",
-  [string]$V2Root = ""
+  [string]$Runtime = "win-x64"
 )
 
 $ErrorActionPreference = "Stop"
@@ -12,17 +11,12 @@ $distRoot = Join-Path $repoRoot "dist"
 $releaseName = "NSArmoireButler-v$Version-$Runtime"
 $publishDir = Join-Path $publishRoot $releaseName
 $zipPath = Join-Path $distRoot "$releaseName.zip"
-$webRoot = Join-Path $repoRoot "public/web"
+$webProjectRoot = Join-Path $repoRoot "web"
+$embeddedWebRoot = Join-Path $repoRoot "public/web"
 
-if (-not $V2Root) {
-  $V2Root = Join-Path (Split-Path $repoRoot -Parent) "NightingaleSilenceWebV2"
-}
-
-$V2Root = Resolve-Path $V2Root
-
-Push-Location $V2Root
+Push-Location $webProjectRoot
 try {
-  & npm.cmd run build:armoire-local -- --outDir $webRoot --emptyOutDir
+  & npm.cmd run build -- --outDir $embeddedWebRoot --emptyOutDir
   if ($LASTEXITCODE -ne 0) {
     throw "Failed to build the local NSArmoire workbench."
   }
@@ -31,7 +25,7 @@ finally {
   Pop-Location
 }
 
-if (-not (Test-Path (Join-Path $webRoot "index.html"))) {
+if (-not (Test-Path (Join-Path $embeddedWebRoot "index.html"))) {
   throw "The local NSArmoire workbench is missing index.html."
 }
 

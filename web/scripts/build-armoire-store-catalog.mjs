@@ -72,7 +72,10 @@ const GLOBAL_PRODUCT_ID_BY_OUTFIT_ID = new Map([
   ['cn-1949696744794300417', 1073],
   ['cn-2029848962696134657', 1141],
   ['cn-2047568766563434497', 1147],
-  ['cn-2054809453562417152', 1156]
+  ['cn-2054809453562417152', 1156],
+  ['cn-2080512509318778880', 1171],
+  ['cn-2080508429041127424', 1169],
+  ['cn-2080507827309498369', 1165]
 ])
 const STORE_TAG_ORDER = [
   'npcCostume',
@@ -181,7 +184,11 @@ const ITEM_NAME_WORDS = [
   '手套',
   '靴',
   '鞋',
+  '草履',
   '凉鞋',
+  '太阳镜',
+  '眼镜',
+  '墨镜',
   '上衣',
   '外套',
   '短衣',
@@ -350,7 +357,9 @@ const COVER_ITEM_NAME_HINTS = {
 const MANUAL_OUTFIT_ITEM_IDS_BY_ID = new Map([
   ['cn-485', [21017, 21018, 21019, 21020, 21021]],
   ['cn-484', [21017, 21018, 21019, 21020, 21026]],
-  ['cn-2029848962696134657', [50451, 50452, 50453]]
+  ['cn-2029848962696134657', [50451, 50452, 50453]],
+  // The CN product description currently omits the chest and hands from this four-piece set.
+  ['cn-2080507827309498369', [52656, 52657, 52658, 52659]]
 ])
 const MANUAL_OUTFIT_DETAIL_TAGS_BY_ID = new Map([
   ['cn-485', ['maleOnly']],
@@ -1227,13 +1236,17 @@ function buildOutfitFromCnProduct(row, nameIndex, catalogItemIndex) {
       : []
   const manualItemIds = MANUAL_OUTFIT_ITEM_IDS_BY_ID.get(outfitId) ?? []
   const itemIds =
-    extractedItemIds.length > 0
+    manualItemIds.length > 0
+      ? manualItemIds
+      : extractedItemIds.length > 0
       ? extractedItemIds
       : fallbackItemIds.length > 0
         ? fallbackItemIds
-        : manualItemIds
+        : []
   const itemNames =
-    extractedItemNames.length > 0
+    manualItemIds.length > 0
+      ? getCatalogItemNames(itemIds, catalogItemIndex)
+      : extractedItemNames.length > 0
       ? extractedItemNames
       : getCatalogItemNames(itemIds, catalogItemIndex)
   const detailTags = MANUAL_OUTFIT_DETAIL_TAGS_BY_ID.get(outfitId) ?? []

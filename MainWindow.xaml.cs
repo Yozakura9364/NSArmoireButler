@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using System.Windows;
 using System.Windows.Input;
 using Microsoft.Web.WebView2.Core;
@@ -7,11 +8,15 @@ namespace NightingaleSilence.NSArmoire.Helper;
 public partial class MainWindow : Window
 {
     private readonly Uri workbenchUrl;
+    private readonly ReleaseUpdateChecker releaseUpdateChecker;
+    private readonly CancellationTokenSource updateCheckCancellation = new();
     private bool webViewInitialized;
+    private bool updateCheckStarted;
 
-    internal MainWindow(Uri workbenchUrl)
+    internal MainWindow(Uri workbenchUrl, ReleaseUpdateChecker releaseUpdateChecker)
     {
         this.workbenchUrl = workbenchUrl;
+        this.releaseUpdateChecker = releaseUpdateChecker;
         InitializeComponent();
         Loaded += MainWindow_OnLoaded;
     }
@@ -19,6 +24,53 @@ public partial class MainWindow : Window
     private async void MainWindow_OnLoaded(object sender, RoutedEventArgs e)
     {
         await InitializeWebView();
+        await CheckForUpdate();
+    }
+
+    private async Task CheckForUpdate()
+    {
+        if (updateCheckStarted)
+        {
+            return;
+        }
+
+        updateCheckStarted = true;
+        var update = await releaseUpdateChecker.CheckAsync(
+            ArmoireContracts.HelperVersion,
+            updateCheckCancellation.Token);
+        if (update is null || updateCheckCancellation.IsCancellationRequested)
+        {
+            return;
+        }
+
+        var choice = MessageBox.Show(
+            this,
+            $"发现衣柜管家新版本 {update.TagName}。\n\n当前版本：v{ArmoireContracts.HelperVersion}\n\n是否打开下载页面？",
+            "衣柜管家更新",
+            MessageBoxButton.YesNo,
+            MessageBoxImage.Information);
+        if (choice != MessageBoxResult.Yes)
+        {
+            return;
+        }
+
+        try
+        {
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = update.ReleasePage.AbsoluteUri,
+                UseShellExecute = true
+            });
+        }
+        catch
+        {
+            MessageBox.Show(
+                this,
+                "无法打开下载页面，请前往衣柜管家 GitHub Releases 页面下载最新版本。",
+                "衣柜管家更新",
+                MessageBoxButton.OK,
+                MessageBoxImage.Warning);
+        }
     }
 
     private async Task InitializeWebView()
@@ -128,6 +180,8 @@ public partial class MainWindow : Window
 
     protected override void OnClosed(EventArgs e)
     {
+        updateCheckCancellation.Cancel();
+        updateCheckCancellation.Dispose();
         WorkbenchWebView.Dispose();
         base.OnClosed(e);
     }

@@ -170,6 +170,13 @@ export interface ArmoireSnapshot {
 export interface ArmoireGrowthWeaponMaterialRequirement {
   itemId: number
   quantity: number
+  /**
+   * 'perWeapon' (default): every weapon line needs its own copies.
+   * 'once': a one-time series quest requirement — needed at most once per
+   * series no matter how many weapon lines remain, and already satisfied
+   * when any line completed the stage holding it.
+   */
+  scope?: 'perWeapon' | 'once'
 }
 
 export interface ArmoireGrowthWeaponStage {
@@ -235,6 +242,49 @@ export interface ArmoireGrowthWeaponProgress {
   achievementStatus: ArmoireProbeStatus
   materialStatus: ArmoireProbeStatus
   series: ArmoireGrowthWeaponSeriesProgress[]
+  materials: ArmoireGrowthWeaponMaterialProgress[]
+}
+
+/**
+ * A target scope for aggregation (T13). Empty arrays select everything;
+ * `stageId` targets a single stage (undefined = the final stage of each line).
+ */
+export interface ArmoireGrowthWeaponTarget {
+  seriesIds: string[]
+  jobIds: string[]
+  stageId?: string
+}
+
+/** Per-stage completion counts across the lines in scope. */
+export interface ArmoireGrowthWeaponStageTally {
+  stageId: string
+  order: number
+  name?: string
+  completed: number
+  next: number
+  locked: number
+  unknown: number
+}
+
+export interface ArmoireGrowthWeaponTargetSeries {
+  seriesId: string
+  name?: string
+  stageTallies: ArmoireGrowthWeaponStageTally[]
+}
+
+export interface ArmoireGrowthWeaponTargetProgress {
+  achievementStatus: ArmoireProbeStatus
+  materialStatus: ArmoireProbeStatus
+  /** True only when achievement + material scan are both ready, so every
+   *  material row's missingQuantity is a definite number. */
+  materialsReady: boolean
+  seriesCount: number
+  lineCount: number
+  /** Lines whose highest completed stage reached the target stage. */
+  completedLineCount: number
+  /** Lines whose stage progression is unknown (achievement probe not ready). */
+  unknownLineCount: number
+  series: ArmoireGrowthWeaponTargetSeries[]
   materials: ArmoireGrowthWeaponMaterialProgress[]
 }
 

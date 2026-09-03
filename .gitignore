@@ -22,3 +22,4 @@ web/*.tsbuildinfo
 # Generated catalog data (rebuilt by web/scripts/*.mjs from CSV dumps)
 web/public/data/
 web/data/growth-weapons/audit.json
+tasks/handoff-*.md

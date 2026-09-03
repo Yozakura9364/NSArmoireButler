@@ -34,6 +34,7 @@ http://127.0.0.1:8015/#/?connect=1
 - 展示容器分布、收藏柜进度、投影台套装散件、同模型、染色风险、可交易物品和生产/采集复制品建议。
 - 使用拆分后的静态 catalog 和 item chunk，避免空页面加载完整大型目录。
 - Helper 仅监听 `127.0.0.1`，网页和 snapshot 默认在本地处理。
+- Helper 每次启动后通过 `Yozakura9364/NSArmoireButler/releases/latest` 检查 GitHub 指向的最新正式 Release；仅在版本高于当前 Helper 时提示用户打开该仓库的 Release 页面。超时、离线、异常响应或非目标仓库地址均静默忽略，不阻塞本地工作台启动。
 
 成长型武器进度当前采用独立数据口径：
 
@@ -85,7 +86,8 @@ Helper API 主要包括 `/health`、`/processes`、`/process/select`、`/probe`�
 3. `cd web; npm run build`
 4. `cd web; npm run check:armoire-store-catalog`
 5. `dotnet build NSArmoireButler.csproj --no-restore`
-6. 启动 Helper 后检查 `/health`、`/probe`、`/snapshot` 和根页面；桌面与移动视口各检查一次。
+6. `dotnet run --project tests/ReleaseUpdateChecker.Tests/ReleaseUpdateChecker.Tests.csproj`
+7. 启动 Helper 后检查 `/health`、`/probe`、`/snapshot` 和根页面；桌面与移动视口各检查一次。
 
 成长型武器变更还应覆盖：阶段成就已完成、成就探测不完整、素材扫描完整、素材扫描不完整和素材数量不足五种状态。
 

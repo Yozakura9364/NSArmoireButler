@@ -1,0 +1,1619 @@
+{
+  "schemaVersion": "nsarmoire.growthWeaponSource.v1",
+  "seriesId": "eureka",
+  "name": "Eureka 优雷卡/禁地兵装",
+  "note": "常风(i355) → 元素(i370) → 涌火(i385) → 优雷卡(i405 最终形态);阶段成就锚定装等经 Item.csv 核实;区域水晶类材料可入背包,元素等级/文理图鉴/区域剧情不可从物品栏证明;材料全职业共享",
+  "gameVersion": "2026.07.16",
+  "auditRevision": "1c60a8bd7f27683593066ccb4536f2531a4f2159",
+  "weaponLines": [
+    {
+      "id": "pld",
+      "name": "骑士",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2030
+          ],
+          "itemIds": [
+            21990,
+            22005
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2082
+          ],
+          "itemIds": [
+            22957,
+            22972
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2143
+          ],
+          "itemIds": [
+            24071,
+            24086
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2212
+          ],
+          "itemIds": [
+            24691,
+            24706
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "name": "战士",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2031
+          ],
+          "itemIds": [
+            21992
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2083
+          ],
+          "itemIds": [
+            22959
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2144
+          ],
+          "itemIds": [
+            24073
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2213
+          ],
+          "itemIds": [
+            24693
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drk",
+      "name": "暗黑骑士",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2032
+          ],
+          "itemIds": [
+            21996
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2084
+          ],
+          "itemIds": [
+            22963
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2145
+          ],
+          "itemIds": [
+            24077
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2214
+          ],
+          "itemIds": [
+            24697
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drg",
+      "name": "龙骑士",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2033
+          ],
+          "itemIds": [
+            21993
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2085
+          ],
+          "itemIds": [
+            22960
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2146
+          ],
+          "itemIds": [
+            24074
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2215
+          ],
+          "itemIds": [
+            24694
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mnk",
+      "name": "武僧",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2034
+          ],
+          "itemIds": [
+            21991
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2086
+          ],
+          "itemIds": [
+            22958
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2147
+          ],
+          "itemIds": [
+            24072
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2216
+          ],
+          "itemIds": [
+            24692
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nin",
+      "name": "忍者",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2035
+          ],
+          "itemIds": [
+            21995
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2087
+          ],
+          "itemIds": [
+            22962
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2148
+          ],
+          "itemIds": [
+            24076
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2217
+          ],
+          "itemIds": [
+            24696
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "武士",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2036
+          ],
+          "itemIds": [
+            22003
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2088
+          ],
+          "itemIds": [
+            22970
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2149
+          ],
+          "itemIds": [
+            24084
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2218
+          ],
+          "itemIds": [
+            24704
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brd",
+      "name": "吟游诗人",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2037
+          ],
+          "itemIds": [
+            21994
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2089
+          ],
+          "itemIds": [
+            22961
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2150
+          ],
+          "itemIds": [
+            24075
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2219
+          ],
+          "itemIds": [
+            24695
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mch",
+      "name": "机工士",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2038
+          ],
+          "itemIds": [
+            21997
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2090
+          ],
+          "itemIds": [
+            22964
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2151
+          ],
+          "itemIds": [
+            24078
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2220
+          ],
+          "itemIds": [
+            24698
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blm",
+      "name": "黑魔法师",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2039
+          ],
+          "itemIds": [
+            21999
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2091
+          ],
+          "itemIds": [
+            22966
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2152
+          ],
+          "itemIds": [
+            24080
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2221
+          ],
+          "itemIds": [
+            24700
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smn",
+      "name": "召唤师",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2040
+          ],
+          "itemIds": [
+            22000
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2092
+          ],
+          "itemIds": [
+            22967
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2153
+          ],
+          "itemIds": [
+            24081
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2222
+          ],
+          "itemIds": [
+            24701
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdm",
+      "name": "赤魔法师",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2041
+          ],
+          "itemIds": [
+            22004
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2093
+          ],
+          "itemIds": [
+            22971
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2154
+          ],
+          "itemIds": [
+            24085
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2223
+          ],
+          "itemIds": [
+            24705
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whm",
+      "name": "白魔法师",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2042
+          ],
+          "itemIds": [
+            21998
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2094
+          ],
+          "itemIds": [
+            22965
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2155
+          ],
+          "itemIds": [
+            24079
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2224
+          ],
+          "itemIds": [
+            24699
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch",
+      "name": "学者",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2043
+          ],
+          "itemIds": [
+            22001
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2095
+          ],
+          "itemIds": [
+            22968
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2156
+          ],
+          "itemIds": [
+            24082
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2225
+          ],
+          "itemIds": [
+            24702
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ast",
+      "name": "占星术士",
+      "stages": [
+        {
+          "id": "anemos",
+          "order": 1,
+          "name": "常风",
+          "achievementIds": [
+            2044
+          ],
+          "itemIds": [
+            22002
+          ],
+          "note": "以旧化的特职武器(290)为基底;乱属性水晶为 100+400+800 累计;元素等级与区域剧情不可从物品栏证明",
+          "materials": [
+            {
+              "itemId": 21801,
+              "quantity": 1300,
+              "name": "乱属性水晶"
+            },
+            {
+              "itemId": 21802,
+              "quantity": 3,
+              "name": "帕祖祖的羽毛"
+            }
+          ]
+        },
+        {
+          "id": "element",
+          "order": 2,
+          "name": "元素",
+          "achievementIds": [
+            2096
+          ],
+          "itemIds": [
+            22969
+          ],
+          "note": "结冰乱属性水晶为 5+10+16 累计(恒冰→恒冰+1→元素)",
+          "materials": [
+            {
+              "itemId": 23309,
+              "quantity": 31,
+              "name": "结冰乱属性水晶"
+            },
+            {
+              "itemId": 22976,
+              "quantity": 500,
+              "name": "恒冰水晶"
+            },
+            {
+              "itemId": 22975,
+              "quantity": 5,
+              "name": "娄希的冰片"
+            }
+          ]
+        },
+        {
+          "id": "pyros",
+          "order": 3,
+          "name": "涌火",
+          "achievementIds": [
+            2157
+          ],
+          "itemIds": [
+            24083
+          ],
+          "note": "涌火水晶为 150+200+300 累计;另需收集 10/20/30 个文理技能图鉴(不可从物品栏证明)",
+          "materials": [
+            {
+              "itemId": 24124,
+              "quantity": 650,
+              "name": "涌火水晶"
+            },
+            {
+              "itemId": 24123,
+              "quantity": 5,
+              "name": "彭忒西勒亚的火种"
+            }
+          ]
+        },
+        {
+          "id": "hydatos",
+          "order": 4,
+          "name": "优雷卡",
+          "achievementIds": [
+            2226
+          ],
+          "itemIds": [
+            24703
+          ],
+          "note": "丰水水晶为 50+100+100+100 累计(丰水→丰水+1→新禁地兵装→最终形态)",
+          "materials": [
+            {
+              "itemId": 24807,
+              "quantity": 350,
+              "name": "丰水水晶"
+            },
+            {
+              "itemId": 24806,
+              "quantity": 5,
+              "name": "水晶龙之鳞"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

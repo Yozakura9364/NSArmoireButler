@@ -1,0 +1,4634 @@
+{
+  "schemaVersion": "nsarmoire.growthWeaponSource.v1",
+  "seriesId": "phantom",
+  "name": "Phantom 幻境武器",
+  "note": "半影(i745) → 本影(i760) → 黯影(i775) → 蚀影(i790,无成就) → 秘影(i795);阶段成就锚定装等经 Item.csv 核实;每把升级素材(四阶月亮矿石各×3)与系列一次性素材(scope=once,任务线材料)均经 SpecialShop/追踪表 1.58 交叉核实;魔球盘充能/战斗记忆等不可扫描条件记入 note",
+  "gameVersion": "2026.07.16",
+  "auditRevision": "1c60a8bd7f27683593066ccb4536f2531a4f2159",
+  "weaponLines": [
+    {
+      "id": "pld",
+      "name": "骑士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3638
+          ],
+          "itemIds": [
+            47869,
+            47890
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3752
+          ],
+          "itemIds": [
+            47006,
+            47027
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3842
+          ],
+          "itemIds": [
+            50032,
+            50053
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3949
+          ],
+          "itemIds": [
+            51000,
+            51021
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "name": "战士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3639
+          ],
+          "itemIds": [
+            47871
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3753
+          ],
+          "itemIds": [
+            47008
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3843
+          ],
+          "itemIds": [
+            50034
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3950
+          ],
+          "itemIds": [
+            51002
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drk",
+      "name": "暗黑骑士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3640
+          ],
+          "itemIds": [
+            47879
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3754
+          ],
+          "itemIds": [
+            47016
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3844
+          ],
+          "itemIds": [
+            50042
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3951
+          ],
+          "itemIds": [
+            51010
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gnb",
+      "name": "绝枪战士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3641
+          ],
+          "itemIds": [
+            47884
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3755
+          ],
+          "itemIds": [
+            47021
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3845
+          ],
+          "itemIds": [
+            50047
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3952
+          ],
+          "itemIds": [
+            51015
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drg",
+      "name": "龙骑士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3642
+          ],
+          "itemIds": [
+            47872
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3756
+          ],
+          "itemIds": [
+            47009
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3846
+          ],
+          "itemIds": [
+            50035
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3953
+          ],
+          "itemIds": [
+            51003
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mnk",
+      "name": "武僧",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3643
+          ],
+          "itemIds": [
+            47870
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3757
+          ],
+          "itemIds": [
+            47007
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3847
+          ],
+          "itemIds": [
+            50033
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3954
+          ],
+          "itemIds": [
+            51001
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nin",
+      "name": "忍者",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3644
+          ],
+          "itemIds": [
+            47878
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3758
+          ],
+          "itemIds": [
+            47015
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3848
+          ],
+          "itemIds": [
+            50041
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3955
+          ],
+          "itemIds": [
+            51009
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vpr",
+      "name": "蝰蛇剑士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3645
+          ],
+          "itemIds": [
+            47888
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3759
+          ],
+          "itemIds": [
+            47025
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3849
+          ],
+          "itemIds": [
+            50051
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3956
+          ],
+          "itemIds": [
+            51019
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "武士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3646
+          ],
+          "itemIds": [
+            47882
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3760
+          ],
+          "itemIds": [
+            47019
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3850
+          ],
+          "itemIds": [
+            50045
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3957
+          ],
+          "itemIds": [
+            51013
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rpr",
+      "name": "钐镰客",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3647
+          ],
+          "itemIds": [
+            47886
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3761
+          ],
+          "itemIds": [
+            47023
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3851
+          ],
+          "itemIds": [
+            50049
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3958
+          ],
+          "itemIds": [
+            51017
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brd",
+      "name": "吟游诗人",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3648
+          ],
+          "itemIds": [
+            47873
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3762
+          ],
+          "itemIds": [
+            47010
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3852
+          ],
+          "itemIds": [
+            50036
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3959
+          ],
+          "itemIds": [
+            51004
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mch",
+      "name": "机工士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3649
+          ],
+          "itemIds": [
+            47880
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3763
+          ],
+          "itemIds": [
+            47017
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3853
+          ],
+          "itemIds": [
+            50043
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3960
+          ],
+          "itemIds": [
+            51011
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dnc",
+      "name": "舞者",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3650
+          ],
+          "itemIds": [
+            47885
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3764
+          ],
+          "itemIds": [
+            47022
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3854
+          ],
+          "itemIds": [
+            50048
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3961
+          ],
+          "itemIds": [
+            51016
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blm",
+      "name": "黑魔法师",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3651
+          ],
+          "itemIds": [
+            47875
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3765
+          ],
+          "itemIds": [
+            47012
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3855
+          ],
+          "itemIds": [
+            50038
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3962
+          ],
+          "itemIds": [
+            51006
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smn",
+      "name": "召唤师",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3652
+          ],
+          "itemIds": [
+            47876
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3766
+          ],
+          "itemIds": [
+            47013
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3856
+          ],
+          "itemIds": [
+            50039
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3963
+          ],
+          "itemIds": [
+            51007
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdm",
+      "name": "赤魔法师",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3653
+          ],
+          "itemIds": [
+            47883
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3767
+          ],
+          "itemIds": [
+            47020
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3857
+          ],
+          "itemIds": [
+            50046
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3964
+          ],
+          "itemIds": [
+            51014
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pct",
+      "name": "绘灵法师",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3654
+          ],
+          "itemIds": [
+            47889
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3768
+          ],
+          "itemIds": [
+            47026
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3858
+          ],
+          "itemIds": [
+            50052
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3965
+          ],
+          "itemIds": [
+            51020
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whm",
+      "name": "白魔法师",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3655
+          ],
+          "itemIds": [
+            47874
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3769
+          ],
+          "itemIds": [
+            47011
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3859
+          ],
+          "itemIds": [
+            50037
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3966
+          ],
+          "itemIds": [
+            51005
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch",
+      "name": "学者",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3656
+          ],
+          "itemIds": [
+            47877
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3770
+          ],
+          "itemIds": [
+            47014
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3860
+          ],
+          "itemIds": [
+            50040
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3967
+          ],
+          "itemIds": [
+            51008
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ast",
+      "name": "占星术士",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3657
+          ],
+          "itemIds": [
+            47881
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3771
+          ],
+          "itemIds": [
+            47018
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3861
+          ],
+          "itemIds": [
+            50044
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3968
+          ],
+          "itemIds": [
+            51012
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sge",
+      "name": "贤者",
+      "stages": [
+        {
+          "id": "penumbra",
+          "order": 1,
+          "name": "半影",
+          "achievementIds": [
+            3658
+          ],
+          "itemIds": [
+            47887
+          ],
+          "note": "半魂晶为系列一次性需求(仅第一把);此后每把武器需新月矿石×3(各 500 数理)",
+          "materials": [
+            {
+              "itemId": 47750,
+              "quantity": 3,
+              "name": "新月矿石"
+            },
+            {
+              "itemId": 47744,
+              "quantity": 3,
+              "name": "青色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47745,
+              "quantity": 3,
+              "name": "碧色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47746,
+              "quantity": 3,
+              "name": "绿色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47747,
+              "quantity": 3,
+              "name": "橙色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47748,
+              "quantity": 3,
+              "name": "紫色半魂晶",
+              "scope": "once"
+            },
+            {
+              "itemId": 47749,
+              "quantity": 3,
+              "name": "黄色半魂晶",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "umbra",
+          "order": 2,
+          "name": "本影",
+          "achievementIds": [
+            3772
+          ],
+          "itemIds": [
+            47024
+          ],
+          "note": "每把需上弦月矿石×3(各 500 数理);任务线一次性素材:犎牛胶(30万金币)/乌托姆陨铁(600双色宝石)/人造暗物质×3(制作),另需魔球盘充能(各 10000 点,不可扫描)",
+          "materials": [
+            {
+              "itemId": 46850,
+              "quantity": 3,
+              "name": "上弦月矿石"
+            },
+            {
+              "itemId": 46854,
+              "quantity": 1,
+              "name": "犎牛胶",
+              "scope": "once"
+            },
+            {
+              "itemId": 46852,
+              "quantity": 1,
+              "name": "乌托姆陨铁",
+              "scope": "once"
+            },
+            {
+              "itemId": 46855,
+              "quantity": 1,
+              "name": "人造暗物质α",
+              "scope": "once"
+            },
+            {
+              "itemId": 46856,
+              "quantity": 1,
+              "name": "人造暗物质β",
+              "scope": "once"
+            },
+            {
+              "itemId": 46857,
+              "quantity": 1,
+              "name": "人造暗物质γ",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "shadow",
+          "order": 3,
+          "name": "黯影",
+          "achievementIds": [
+            3862
+          ],
+          "itemIds": [
+            50050
+          ],
+          "note": "每把需下弦月矿石×3(各 500 数理);任务线一次性素材:灵性黏土(50万金币)/附加属性用部件×3(制作);妖异身体重塑共需水晶混合黏土 1200(任务掉落)",
+          "materials": [
+            {
+              "itemId": 50058,
+              "quantity": 3,
+              "name": "下弦月矿石"
+            },
+            {
+              "itemId": 50054,
+              "quantity": 1,
+              "name": "灵性黏土",
+              "scope": "once"
+            },
+            {
+              "itemId": 50055,
+              "quantity": 1,
+              "name": "附加属性用的部件",
+              "scope": "once"
+            },
+            {
+              "itemId": 50056,
+              "quantity": 1,
+              "name": "附加属性用的金属材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50057,
+              "quantity": 1,
+              "name": "附加属性用的合成树脂",
+              "scope": "once"
+            },
+            {
+              "itemId": 50059,
+              "quantity": 1200,
+              "name": "水晶混合黏土",
+              "scope": "once"
+            }
+          ]
+        },
+        {
+          "id": "secret",
+          "order": 4,
+          "name": "秘影",
+          "achievementIds": [
+            3969
+          ],
+          "itemIds": [
+            51018
+          ],
+          "note": "达成 i795 需:蚀影(i790,每把朔月矿石×3) → 秘影(i795,无素材,战斗记忆);菜刀任务线一次性素材:研磨菜刀用的磨刀石(50万金币)/强化菜刀用材料×3(制作)/消幻晶αβγ 各 100",
+          "materials": [
+            {
+              "itemId": 50977,
+              "quantity": 3,
+              "name": "朔月矿石"
+            },
+            {
+              "itemId": 50970,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀石",
+              "scope": "once"
+            },
+            {
+              "itemId": 50972,
+              "quantity": 1,
+              "name": "强化菜刀用的合金",
+              "scope": "once"
+            },
+            {
+              "itemId": 50971,
+              "quantity": 1,
+              "name": "强化菜刀用的握柄材料",
+              "scope": "once"
+            },
+            {
+              "itemId": 50973,
+              "quantity": 1,
+              "name": "研磨菜刀用的磨刀油",
+              "scope": "once"
+            },
+            {
+              "itemId": 50974,
+              "quantity": 100,
+              "name": "消幻晶α",
+              "scope": "once"
+            },
+            {
+              "itemId": 50975,
+              "quantity": 100,
+              "name": "消幻晶β",
+              "scope": "once"
+            },
+            {
+              "itemId": 50976,
+              "quantity": 100,
+              "name": "消幻晶γ",
+              "scope": "once"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

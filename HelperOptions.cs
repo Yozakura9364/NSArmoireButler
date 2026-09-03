@@ -9,7 +9,7 @@ internal sealed record HelperOptions(
     string WebRoot)
 {
     public Uri WorkbenchUrl =>
-        new($"http://127.0.0.1:{Port}/#/ffxiv/armoire?connect=1");
+        new($"http://127.0.0.1:{Port}/#/?connect=1");
 
     public static HelperOptions Parse(string[] args)
     {

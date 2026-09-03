@@ -114,9 +114,15 @@
                 <NSArmoireGrowthWeaponPanel
                   v-else-if="activeDetailTab === 'growthWeapons'"
                   :progress="growthWeaponProgress"
+                  :target-progress="growthWeaponTargetProgress"
+                  :target="growthWeaponTarget"
+                  :series-options="growthWeaponSeriesOptions"
+                  :job-options="growthWeaponJobOptions"
+                  :stage-options="growthWeaponStageOptions"
                   :status="growthWeaponCatalogStatus"
                   :error="growthWeaponCatalogError"
                   @reload="loadGrowthWeaponCatalog"
+                  @target-change="setGrowthWeaponTarget"
                 />
               </div>
             </section>
@@ -316,6 +322,12 @@ const {
 } = useArmoireSnapshot()
 const {
   progress: growthWeaponProgress,
+  target: growthWeaponTarget,
+  targetProgress: growthWeaponTargetProgress,
+  seriesOptions: growthWeaponSeriesOptions,
+  jobOptions: growthWeaponJobOptions,
+  stageOptions: growthWeaponStageOptions,
+  setTarget: setGrowthWeaponTarget,
   status: growthWeaponCatalogStatus,
   error: growthWeaponCatalogError,
   loadCatalog: loadGrowthWeaponCatalog

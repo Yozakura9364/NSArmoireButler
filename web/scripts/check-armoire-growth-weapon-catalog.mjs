@@ -158,6 +158,13 @@ async function main() {
                 if (!Number.isInteger(material.quantity) || material.quantity <= 0) {
                   errors.push(`阶段 ${series.id}/${line.id}/${stage.id ?? '?'} 素材 quantity 应为正整数(拒绝零/负数量)`)
                 }
+                if (
+                  material.scope !== undefined &&
+                  material.scope !== 'perWeapon' &&
+                  material.scope !== 'once'
+                ) {
+                  errors.push(`阶段 ${series.id}/${line.id}/${stage.id ?? '?'} 素材 scope 应为 perWeapon 或 once`)
+                }
               }
             }
           }

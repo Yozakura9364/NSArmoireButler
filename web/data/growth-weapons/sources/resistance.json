@@ -1,0 +1,2428 @@
+{
+  "schemaVersion": "nsarmoire.growthWeaponSource.v1",
+  "seriesId": "resistance",
+  "name": "Resistance 义武/义军武器",
+  "note": "初始(i485) → 回忆(i500) → 裁决(i515) → 女王(i535);阶段成就锚定装等经 Item.csv 核实(i500+1/i510 无成就,并入相邻阶段);升级依赖女王之刃/博兹雅战线任务推进(不可从物品栏证明);材料全职业共享",
+  "gameVersion": "2026.07.16",
+  "auditRevision": "1c60a8bd7f27683593066ccb4536f2531a4f2159",
+  "weaponLines": [
+    {
+      "id": "pld",
+      "name": "骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2569
+          ],
+          "itemIds": [
+            30228,
+            30245
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2694
+          ],
+          "itemIds": [
+            30785,
+            30802
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2768
+          ],
+          "itemIds": [
+            32669,
+            32686
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2857
+          ],
+          "itemIds": [
+            33462,
+            33479
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "name": "战士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2570
+          ],
+          "itemIds": [
+            30230
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2695
+          ],
+          "itemIds": [
+            30787
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2769
+          ],
+          "itemIds": [
+            32671
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2858
+          ],
+          "itemIds": [
+            33464
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drk",
+      "name": "暗黑骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2571
+          ],
+          "itemIds": [
+            30234
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2696
+          ],
+          "itemIds": [
+            30791
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2770
+          ],
+          "itemIds": [
+            32675
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2859
+          ],
+          "itemIds": [
+            33468
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gnb",
+      "name": "绝枪战士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2572
+          ],
+          "itemIds": [
+            30243
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2697
+          ],
+          "itemIds": [
+            30800
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2771
+          ],
+          "itemIds": [
+            32684
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2860
+          ],
+          "itemIds": [
+            33477
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drg",
+      "name": "龙骑士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2573
+          ],
+          "itemIds": [
+            30231
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2698
+          ],
+          "itemIds": [
+            30788
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2772
+          ],
+          "itemIds": [
+            32672
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2861
+          ],
+          "itemIds": [
+            33465
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mnk",
+      "name": "武僧",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2574
+          ],
+          "itemIds": [
+            30229
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2699
+          ],
+          "itemIds": [
+            30786
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2773
+          ],
+          "itemIds": [
+            32670
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2862
+          ],
+          "itemIds": [
+            33463
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nin",
+      "name": "忍者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2575
+          ],
+          "itemIds": [
+            30233
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2700
+          ],
+          "itemIds": [
+            30790
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2774
+          ],
+          "itemIds": [
+            32674
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2863
+          ],
+          "itemIds": [
+            33467
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "武士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2576
+          ],
+          "itemIds": [
+            30241
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2701
+          ],
+          "itemIds": [
+            30798
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2775
+          ],
+          "itemIds": [
+            32682
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2864
+          ],
+          "itemIds": [
+            33475
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brd",
+      "name": "吟游诗人",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2577
+          ],
+          "itemIds": [
+            30232
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2702
+          ],
+          "itemIds": [
+            30789
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2776
+          ],
+          "itemIds": [
+            32673
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2865
+          ],
+          "itemIds": [
+            33466
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mch",
+      "name": "机工士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2578
+          ],
+          "itemIds": [
+            30235
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2703
+          ],
+          "itemIds": [
+            30792
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2777
+          ],
+          "itemIds": [
+            32676
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2866
+          ],
+          "itemIds": [
+            33469
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dnc",
+      "name": "舞者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2579
+          ],
+          "itemIds": [
+            30244
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2704
+          ],
+          "itemIds": [
+            30801
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2778
+          ],
+          "itemIds": [
+            32685
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2867
+          ],
+          "itemIds": [
+            33478
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blm",
+      "name": "黑魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2580
+          ],
+          "itemIds": [
+            30237
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2705
+          ],
+          "itemIds": [
+            30794
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2779
+          ],
+          "itemIds": [
+            32678
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2868
+          ],
+          "itemIds": [
+            33471
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smn",
+      "name": "召唤师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2581
+          ],
+          "itemIds": [
+            30238
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2706
+          ],
+          "itemIds": [
+            30795
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2780
+          ],
+          "itemIds": [
+            32679
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2869
+          ],
+          "itemIds": [
+            33472
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdm",
+      "name": "赤魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2582
+          ],
+          "itemIds": [
+            30242
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2707
+          ],
+          "itemIds": [
+            30799
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2781
+          ],
+          "itemIds": [
+            32683
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2870
+          ],
+          "itemIds": [
+            33476
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whm",
+      "name": "白魔法师",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2583
+          ],
+          "itemIds": [
+            30236
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2708
+          ],
+          "itemIds": [
+            30793
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2782
+          ],
+          "itemIds": [
+            32677
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2871
+          ],
+          "itemIds": [
+            33470
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch",
+      "name": "学者",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2584
+          ],
+          "itemIds": [
+            30239
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2709
+          ],
+          "itemIds": [
+            30796
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2783
+          ],
+          "itemIds": [
+            32680
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2872
+          ],
+          "itemIds": [
+            33473
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ast",
+      "name": "占星术士",
+      "stages": [
+        {
+          "id": "base",
+          "order": 1,
+          "name": "初始",
+          "achievementIds": [
+            2585
+          ],
+          "itemIds": [
+            30240
+          ],
+          "note": "第一把武器经任务免费获得;之后每把需萨维奈灵鳞粉×4(各 250 诗学)",
+          "materials": [
+            {
+              "itemId": 30273,
+              "quantity": 4,
+              "name": "萨维奈灵鳞粉"
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "order": 2,
+          "name": "回忆",
+          "achievementIds": [
+            2710
+          ],
+          "itemIds": [
+            30797
+          ],
+          "note": "达成 i500·回忆 需:+1(烦恼/悲伤/恐惧各 20) → 回忆(勇猛×6)",
+          "materials": [
+            {
+              "itemId": 31573,
+              "quantity": 20,
+              "name": "烦恼的记忆晶块"
+            },
+            {
+              "itemId": 31574,
+              "quantity": 20,
+              "name": "悲伤的记忆晶块"
+            },
+            {
+              "itemId": 31575,
+              "quantity": 20,
+              "name": "恐惧的记忆晶块"
+            },
+            {
+              "itemId": 31576,
+              "quantity": 6,
+              "name": "勇猛的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "judgment",
+          "order": 3,
+          "name": "裁决",
+          "achievementIds": [
+            2784
+          ],
+          "itemIds": [
+            32681
+          ],
+          "note": "达成 i515 裁决+1 需:厌恶×15 + 不祥/忌讳各 18 + 被丢掉的遗物×15 + 传动轴/弹簧/激战一/二集/沉重/粗暴各 30",
+          "materials": [
+            {
+              "itemId": 32956,
+              "quantity": 15,
+              "name": "厌恶的记忆晶块"
+            },
+            {
+              "itemId": 32957,
+              "quantity": 18,
+              "name": "不祥的记忆晶块"
+            },
+            {
+              "itemId": 32958,
+              "quantity": 18,
+              "name": "忌讳的记忆晶块"
+            },
+            {
+              "itemId": 32959,
+              "quantity": 15,
+              "name": "被丢掉的遗物"
+            },
+            {
+              "itemId": 33757,
+              "quantity": 30,
+              "name": "超小型传动轴"
+            },
+            {
+              "itemId": 33758,
+              "quantity": 30,
+              "name": "超小型弹簧"
+            },
+            {
+              "itemId": 33759,
+              "quantity": 30,
+              "name": "激战的战斗记录：第一集"
+            },
+            {
+              "itemId": 33760,
+              "quantity": 30,
+              "name": "激战的战斗记录：第二集"
+            },
+            {
+              "itemId": 33763,
+              "quantity": 30,
+              "name": "沉重的记忆晶块"
+            },
+            {
+              "itemId": 33764,
+              "quantity": 30,
+              "name": "粗暴的记忆晶块"
+            }
+          ]
+        },
+        {
+          "id": "queen",
+          "order": 4,
+          "name": "女王",
+          "achievementIds": [
+            2873
+          ],
+          "itemIds": [
+            33474
+          ],
+          "note": "记忆保护剂×4 仅用于重新分配强化度,不计入需求",
+          "materials": [
+            {
+              "itemId": 33767,
+              "quantity": 15,
+              "name": "光辉的激情晶块"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

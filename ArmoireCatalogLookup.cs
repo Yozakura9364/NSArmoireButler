@@ -143,7 +143,7 @@ internal sealed class ArmoireCatalogLookup
         return null;
     }
 
-    private static IEnumerable<string> EnumerateSearchRoots()
+    internal static IEnumerable<string> EnumerateSearchRoots()
     {
         var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
